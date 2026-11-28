@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T11:01:10.762-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-  "lastId": "18w6gfn000",
-  "lastFilePath": "bleepingcomp/pages/2026/11/28/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat.md",
+  "updatedAt": "2026-11-28T13:01:00.636-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "lastId": "1ucizoe000",
+  "lastFilePath": "bleepingcomp/pages/2026/11/28/college-board-confirms-data-breach-after-unauthorized-password-changes.md",
   "items": [
     {
-      "id": "18w6gfn000",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "filePath": "bleepingcomp/pages/2026/11/28/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat.md",
-      "committedAt": "2026-11-28T11:01:10.762-05:00",
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
+      "id": "1ucizoe000",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "filePath": "bleepingcomp/pages/2026/11/28/college-board-confirms-data-breach-after-unauthorized-password-changes.md",
+      "committedAt": "2026-11-28T13:01:00.636-05:00",
+      "title": "College Board confirms data breach after unauthorized password changes"
     }
   ]
 }
