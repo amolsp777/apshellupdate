@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T11:01:40.973-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-  "lastId": "18shnub000",
-  "lastFilePath": "bleepingcomp/pages/2026/11/30/ai-agents-can-cut-security-cornersand-you-wouldnt-even-notice.md",
+  "updatedAt": "2026-11-30T12:01:00.752-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+  "lastId": "1scevg3000",
+  "lastFilePath": "bleepingcomp/pages/2026/11/30/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites.md",
   "items": [
     {
-      "id": "18shnub000",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
-      "filePath": "bleepingcomp/pages/2026/11/30/ai-agents-can-cut-security-cornersand-you-wouldnt-even-notice.md",
-      "committedAt": "2026-11-30T11:01:40.973-05:00",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice"
+      "id": "1scevg3000",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "filePath": "bleepingcomp/pages/2026/11/30/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites.md",
+      "committedAt": "2026-11-30T12:01:00.752-05:00",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
     }
   ]
 }
