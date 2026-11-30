@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T16:01:05.931-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-  "lastId": "i0x42b0000",
-  "lastFilePath": "bleepingcomp/pages/2026/11/30/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach.md",
+  "updatedAt": "2026-11-30T17:01:22.669-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+  "lastId": "jhnxz20000",
+  "lastFilePath": "bleepingcomp/pages/2026/11/30/turnitin-confirms-student-data-exposed-in-education-platform-breach.md",
   "items": [
     {
-      "id": "i0x42b0000",
-      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "filePath": "bleepingcomp/pages/2026/11/30/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach.md",
-      "committedAt": "2026-11-30T16:01:05.931-05:00",
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach"
+      "id": "jhnxz20000",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "filePath": "bleepingcomp/pages/2026/11/30/turnitin-confirms-student-data-exposed-in-education-platform-breach.md",
+      "committedAt": "2026-11-30T17:01:22.669-05:00",
+      "title": "Turnitin confirms student data exposed in education platform breach"
     }
   ]
 }
