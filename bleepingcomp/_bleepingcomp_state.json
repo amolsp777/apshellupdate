@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T12:01:00.752-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-  "lastId": "1scevg3000",
-  "lastFilePath": "bleepingcomp/pages/2026/11/30/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites.md",
+  "updatedAt": "2026-11-30T16:01:05.931-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+  "lastId": "i0x42b0000",
+  "lastFilePath": "bleepingcomp/pages/2026/11/30/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach.md",
   "items": [
     {
-      "id": "1scevg3000",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "filePath": "bleepingcomp/pages/2026/11/30/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites.md",
-      "committedAt": "2026-11-30T12:01:00.752-05:00",
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
+      "id": "i0x42b0000",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "filePath": "bleepingcomp/pages/2026/11/30/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach.md",
+      "committedAt": "2026-11-30T16:01:05.931-05:00",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach"
     }
   ]
 }
