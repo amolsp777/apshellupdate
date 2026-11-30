@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:01:00.184-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-  "lastId": "gtsm9e0000",
-  "lastFilePath": "bleepingcomp/pages/2026/11/30/easydns-data-breach-exposes-customer-personal-info-aws-keys.md",
+  "updatedAt": "2026-11-30T06:01:22.451-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+  "lastId": "1h8uwyq000",
+  "lastFilePath": "bleepingcomp/pages/2026/11/30/runescape-dev-discloses-breach-warns-players-to-change-passwords.md",
   "items": [
     {
-      "id": "gtsm9e0000",
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "filePath": "bleepingcomp/pages/2026/11/30/easydns-data-breach-exposes-customer-personal-info-aws-keys.md",
-      "committedAt": "2026-11-30T04:01:00.184-05:00",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys"
+      "id": "1h8uwyq000",
+      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "filePath": "bleepingcomp/pages/2026/11/30/runescape-dev-discloses-breach-warns-players-to-change-passwords.md",
+      "committedAt": "2026-11-30T06:01:22.451-05:00",
+      "title": "RuneScape dev discloses breach, warns players to change passwords"
     }
   ]
 }
