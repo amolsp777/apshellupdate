@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T03:00:42.314-06:00",
-  "lastLink": "https://cyberpress.org/college-board-data-breach/",
-  "lastId": "1khulue000",
-  "lastFilePath": "cyberpress/pages/2026/11/30/college-board-the-sat-exam-provider-suffers-data-breach-and-initiates-password-r.md",
+  "updatedAt": "2026-11-30T04:00:35.277-06:00",
+  "lastLink": "https://cyberpress.org/exploit-claims-defender-update-blocking/",
+  "lastId": "bg54wp0000",
+  "lastFilePath": "cyberpress/pages/2026/11/30/hackers-advertise-windows-exploit-that-claims-to-silently-stop-microsoft-defende.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1117,6 +1117,13 @@
       "filePath": "cyberpress/pages/2026/11/30/college-board-the-sat-exam-provider-suffers-data-breach-and-initiates-password-r.md",
       "committedAt": "2026-11-30T03:00:42.314-06:00",
       "title": "College Board, the SAT Exam Provider, Suffers Data Breach and Initiates Password Resets"
+    },
+    {
+      "id": "bg54wp0000",
+      "link": "https://cyberpress.org/exploit-claims-defender-update-blocking/",
+      "filePath": "cyberpress/pages/2026/11/30/hackers-advertise-windows-exploit-that-claims-to-silently-stop-microsoft-defende.md",
+      "committedAt": "2026-11-30T04:00:35.277-06:00",
+      "title": "Hackers Advertise Windows Exploit That Claims to Silently Stop Microsoft Defender Updates"
     }
   ]
 }
