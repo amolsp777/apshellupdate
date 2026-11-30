@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T08:00:34.668-06:00",
-  "lastLink": "https://cyberpress.org/rubygems-code-execution-flaw/",
-  "lastId": "121lb04000",
-  "lastFilePath": "cyberpress/pages/2026/11/30/critical-flaw-in-rubygems-could-allow-hackers-to-run-arbitrary-code-on-package-r.md",
+  "updatedAt": "2026-11-30T08:00:37.262-06:00",
+  "lastLink": "https://cyberpress.org/wp-rocket-security-vulnerability/",
+  "lastId": "1r914bg000",
+  "lastFilePath": "cyberpress/pages/2026/11/30/hackers-exploit-wp-rocket-flaw-to-run-malicious-code-on-wordpress-sites-without-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1152,6 +1152,13 @@
       "filePath": "cyberpress/pages/2026/11/30/critical-flaw-in-rubygems-could-allow-hackers-to-run-arbitrary-code-on-package-r.md",
       "committedAt": "2026-11-30T08:00:34.668-06:00",
       "title": "Critical Flaw in RubyGems Could Allow Hackers to Run Arbitrary Code on Package Registry Servers"
+    },
+    {
+      "id": "1r914bg000",
+      "link": "https://cyberpress.org/wp-rocket-security-vulnerability/",
+      "filePath": "cyberpress/pages/2026/11/30/hackers-exploit-wp-rocket-flaw-to-run-malicious-code-on-wordpress-sites-without-.md",
+      "committedAt": "2026-11-30T08:00:37.262-06:00",
+      "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In"
     }
   ]
 }
