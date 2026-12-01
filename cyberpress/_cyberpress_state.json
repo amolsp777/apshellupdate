@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:00:41.988-06:00",
-  "lastLink": "https://cyberpress.org/fake-authenticators-infect-220/",
-  "lastId": "1rshv6f000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/220-victims-found-in-malware-campaign-using-fake-microsoft-store-authenticator-a.md",
+  "updatedAt": "2026-12-01T01:00:44.454-06:00",
+  "lastLink": "https://cyberpress.org/gta-vi-scam-steals-passwords/",
+  "lastId": "idwgwa0000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-lure-gta-vi-fans-with-fake-pc-streaming-app-then-install-password-steali.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1208,6 +1208,13 @@
       "filePath": "cyberpress/pages/2026/12/01/220-victims-found-in-malware-campaign-using-fake-microsoft-store-authenticator-a.md",
       "committedAt": "2026-12-01T01:00:41.988-06:00",
       "title": "220 Victims Found in Malware Campaign Using Fake Microsoft Store Authenticator Apps"
+    },
+    {
+      "id": "idwgwa0000",
+      "link": "https://cyberpress.org/gta-vi-scam-steals-passwords/",
+      "filePath": "cyberpress/pages/2026/12/01/hackers-lure-gta-vi-fans-with-fake-pc-streaming-app-then-install-password-steali.md",
+      "committedAt": "2026-12-01T01:00:44.454-06:00",
+      "title": "Hackers Lure GTA VI Fans With Fake PC Streaming App, Then Install Password-Stealing Malware"
     }
   ]
 }
