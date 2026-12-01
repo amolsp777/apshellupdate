@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:01:38.677-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-  "lastId": "15fe8m6000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies.md",
+  "updatedAt": "2026-12-01T07:01:34.175-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+  "lastId": "1a8zj7j000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/microsoft-rolls-out-entra-id-mfa-checks-to-block-automated-fraud.md",
   "items": [
     {
-      "id": "15fe8m6000",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "filePath": "bleepingcomp/pages/2026/12/01/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies.md",
-      "committedAt": "2026-12-01T06:01:38.677-05:00",
-      "title": "CISA warns of hackers using AI tools to target federal agencies"
+      "id": "1a8zj7j000",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "filePath": "bleepingcomp/pages/2026/12/01/microsoft-rolls-out-entra-id-mfa-checks-to-block-automated-fraud.md",
+      "committedAt": "2026-12-01T07:01:34.175-05:00",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud"
     }
   ]
 }
