@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:00:39.458-06:00",
-  "lastLink": "https://cyberpress.org/google-authenticator-ios-update-crashes/",
-  "lastId": "102gdiw000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/google-authenticator-ios-update-crashes-on-launch-locking-iphone-users-out-of-2f.md",
+  "updatedAt": "2026-12-01T01:00:41.988-06:00",
+  "lastLink": "https://cyberpress.org/fake-authenticators-infect-220/",
+  "lastId": "1rshv6f000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/220-victims-found-in-malware-campaign-using-fake-microsoft-store-authenticator-a.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1201,6 +1201,13 @@
       "filePath": "cyberpress/pages/2026/12/01/google-authenticator-ios-update-crashes-on-launch-locking-iphone-users-out-of-2f.md",
       "committedAt": "2026-12-01T01:00:39.458-06:00",
       "title": "Google Authenticator iOS Update Crashes on Launch, Locking iPhone Users Out of 2FA Accounts"
+    },
+    {
+      "id": "1rshv6f000",
+      "link": "https://cyberpress.org/fake-authenticators-infect-220/",
+      "filePath": "cyberpress/pages/2026/12/01/220-victims-found-in-malware-campaign-using-fake-microsoft-store-authenticator-a.md",
+      "committedAt": "2026-12-01T01:00:41.988-06:00",
+      "title": "220 Victims Found in Malware Campaign Using Fake Microsoft Store Authenticator Apps"
     }
   ]
 }
