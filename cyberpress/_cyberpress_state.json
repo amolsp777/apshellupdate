@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:00:36.800-06:00",
-  "lastLink": "https://cyberpress.org/canada-websites-ai-linked-network-intrusions/",
-  "lastId": "v7jy390000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/canada-warns-government-websites-may-go-offline-following-ai-linked-network-intr.md",
+  "updatedAt": "2026-12-01T05:00:35.510-06:00",
+  "lastLink": "https://cyberpress.org/turnitin-security-flaws/",
+  "lastId": "15cr4od000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1243,6 +1243,13 @@
       "filePath": "cyberpress/pages/2026/12/01/canada-warns-government-websites-may-go-offline-following-ai-linked-network-intr.md",
       "committedAt": "2026-12-01T04:00:36.800-06:00",
       "title": "Canada Warns Government Websites May Go Offline Following AI-Linked Network Intrusions"
+    },
+    {
+      "id": "15cr4od000",
+      "link": "https://cyberpress.org/turnitin-security-flaws/",
+      "filePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
+      "committedAt": "2026-12-01T05:00:35.510-06:00",
+      "title": "Hackers Exploit Turnitin Security Flaws to Access Student and Educator Account Information"
     }
   ]
 }
