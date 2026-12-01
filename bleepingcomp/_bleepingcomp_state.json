@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T11:01:29.886-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-  "lastId": "160sfsj000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/why-the-service-desk-must-rethink-identity-verification.md",
+  "updatedAt": "2026-12-01T12:01:23.433-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+  "lastId": "fkrvk10000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-se.md",
   "items": [
     {
-      "id": "160sfsj000",
-      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "filePath": "bleepingcomp/pages/2026/12/01/why-the-service-desk-must-rethink-identity-verification.md",
-      "committedAt": "2026-12-01T11:01:29.886-05:00",
-      "title": "Why the Service Desk Must Rethink Identity Verification"
+      "id": "fkrvk10000",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "filePath": "bleepingcomp/pages/2026/12/01/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-se.md",
+      "committedAt": "2026-12-01T12:01:23.433-05:00",
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history"
     }
   ]
 }
