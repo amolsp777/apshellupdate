@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T03:00:38.560-06:00",
-  "lastLink": "https://cyberpress.org/cisa-ai-agents-cyberattacks/",
-  "lastId": "1k25xrv000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/cisa-warns-hackers-are-using-ai-agents-to-launch-faster-cyberattacks-on-us-gover.md",
+  "updatedAt": "2026-12-01T04:00:36.800-06:00",
+  "lastLink": "https://cyberpress.org/canada-websites-ai-linked-network-intrusions/",
+  "lastId": "v7jy390000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/canada-warns-government-websites-may-go-offline-following-ai-linked-network-intr.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1236,6 +1236,13 @@
       "filePath": "cyberpress/pages/2026/12/01/cisa-warns-hackers-are-using-ai-agents-to-launch-faster-cyberattacks-on-us-gover.md",
       "committedAt": "2026-12-01T03:00:38.560-06:00",
       "title": "CISA Warns Hackers Are Using AI Agents to Launch Faster Cyberattacks on US Government Networks"
+    },
+    {
+      "id": "v7jy390000",
+      "link": "https://cyberpress.org/canada-websites-ai-linked-network-intrusions/",
+      "filePath": "cyberpress/pages/2026/12/01/canada-warns-government-websites-may-go-offline-following-ai-linked-network-intr.md",
+      "committedAt": "2026-12-01T04:00:36.800-06:00",
+      "title": "Canada Warns Government Websites May Go Offline Following AI-Linked Network Intrusions"
     }
   ]
 }
