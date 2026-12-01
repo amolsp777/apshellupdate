@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T09:01:11.973-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-  "lastId": "tw9adl0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursday.md",
+  "updatedAt": "2026-12-01T10:01:34.798-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+  "lastId": "1dv76uj000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/japans-largest-power-company-jera-hacked-operations-unaffected.md",
   "items": [
     {
-      "id": "tw9adl0000",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-      "filePath": "bleepingcomp/pages/2026/12/01/cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursday.md",
-      "committedAt": "2026-12-01T09:01:11.973-05:00",
-      "title": "CISA orders federal agencies to patch HFS servers by Thursday"
+      "id": "1dv76uj000",
+      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "filePath": "bleepingcomp/pages/2026/12/01/japans-largest-power-company-jera-hacked-operations-unaffected.md",
+      "committedAt": "2026-12-01T10:01:34.798-05:00",
+      "title": "Japan's largest power company JERA hacked, operations unaffected"
     }
   ]
 }
