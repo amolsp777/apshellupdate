@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:00:47.009-06:00",
-  "lastLink": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/",
-  "lastId": "1qxjmcu000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-steal-50000-ai-and-cloud-keys-then-use-victims-accounts-to-fund-more-cyb.md",
+  "updatedAt": "2026-12-01T01:00:49.421-06:00",
+  "lastLink": "https://cyberpress.org/cyberav3ngers-tamper-with-safeguards/",
+  "lastId": "19elk01000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/cyberav3ngers-hackers-move-beyond-website-defacement-to-manipulate-industrial-sa.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1222,6 +1222,13 @@
       "filePath": "cyberpress/pages/2026/12/01/hackers-steal-50000-ai-and-cloud-keys-then-use-victims-accounts-to-fund-more-cyb.md",
       "committedAt": "2026-12-01T01:00:47.009-06:00",
       "title": "Hackers Steal 50,000 AI and Cloud Keys, Then Use Victims’ Accounts to Fund More Cyberattacks"
+    },
+    {
+      "id": "19elk01000",
+      "link": "https://cyberpress.org/cyberav3ngers-tamper-with-safeguards/",
+      "filePath": "cyberpress/pages/2026/12/01/cyberav3ngers-hackers-move-beyond-website-defacement-to-manipulate-industrial-sa.md",
+      "committedAt": "2026-12-01T01:00:49.421-06:00",
+      "title": "CyberAv3ngers Hackers Move Beyond Website Defacement to Manipulate Industrial Safety Systems"
     }
   ]
 }
