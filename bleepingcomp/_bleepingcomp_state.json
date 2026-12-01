@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T07:01:34.175-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-  "lastId": "1a8zj7j000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/microsoft-rolls-out-entra-id-mfa-checks-to-block-automated-fraud.md",
+  "updatedAt": "2026-12-01T09:01:11.973-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+  "lastId": "tw9adl0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursday.md",
   "items": [
     {
-      "id": "1a8zj7j000",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "filePath": "bleepingcomp/pages/2026/12/01/microsoft-rolls-out-entra-id-mfa-checks-to-block-automated-fraud.md",
-      "committedAt": "2026-12-01T07:01:34.175-05:00",
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud"
+      "id": "tw9adl0000",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "filePath": "bleepingcomp/pages/2026/12/01/cisa-orders-federal-agencies-to-patch-hfs-servers-by-thursday.md",
+      "committedAt": "2026-12-01T09:01:11.973-05:00",
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday"
     }
   ]
 }
