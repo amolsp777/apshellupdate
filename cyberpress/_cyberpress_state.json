@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T05:00:35.510-06:00",
-  "lastLink": "https://cyberpress.org/turnitin-security-flaws/",
-  "lastId": "15cr4od000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
+  "updatedAt": "2026-12-01T05:00:38.134-06:00",
+  "lastLink": "https://cyberpress.org/hackers-breach-easydns-cloud-systems/",
+  "lastId": "1csqw8v000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-breach-easydns-cloud-systems-stealing-customer-data-and-email-password-h.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1250,6 +1250,13 @@
       "filePath": "cyberpress/pages/2026/12/01/hackers-exploit-turnitin-security-flaws-to-access-student-and-educator-account-i.md",
       "committedAt": "2026-12-01T05:00:35.510-06:00",
       "title": "Hackers Exploit Turnitin Security Flaws to Access Student and Educator Account Information"
+    },
+    {
+      "id": "1csqw8v000",
+      "link": "https://cyberpress.org/hackers-breach-easydns-cloud-systems/",
+      "filePath": "cyberpress/pages/2026/12/01/hackers-breach-easydns-cloud-systems-stealing-customer-data-and-email-password-h.md",
+      "committedAt": "2026-12-01T05:00:38.134-06:00",
+      "title": "Hackers Breach easyDNS Cloud Systems, Stealing Customer Data and Email Password Hashes"
     }
   ]
 }
