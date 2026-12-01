@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T05:00:38.134-06:00",
-  "lastLink": "https://cyberpress.org/hackers-breach-easydns-cloud-systems/",
-  "lastId": "1csqw8v000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-breach-easydns-cloud-systems-stealing-customer-data-and-email-password-h.md",
+  "updatedAt": "2026-12-01T05:00:40.917-06:00",
+  "lastLink": "https://cyberpress.org/docker-sandboxes-flaw/",
+  "lastId": "nxh3b00000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-openai-claude-and-gith.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1257,6 +1257,13 @@
       "filePath": "cyberpress/pages/2026/12/01/hackers-breach-easydns-cloud-systems-stealing-customer-data-and-email-password-h.md",
       "committedAt": "2026-12-01T05:00:38.134-06:00",
       "title": "Hackers Breach easyDNS Cloud Systems, Stealing Customer Data and Email Password Hashes"
+    },
+    {
+      "id": "nxh3b00000",
+      "link": "https://cyberpress.org/docker-sandboxes-flaw/",
+      "filePath": "cyberpress/pages/2026/12/01/docker-sandboxes-flaw-could-let-malicious-ai-agents-steal-openai-claude-and-gith.md",
+      "committedAt": "2026-12-01T05:00:40.917-06:00",
+      "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude and GitHub API Keys"
     }
   ]
 }
