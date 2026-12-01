@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T13:01:23.183-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-  "lastId": "17ljsvn000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic.md",
+  "updatedAt": "2026-12-01T14:01:07.330-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+  "lastId": "xkdm5a0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/canada-says-ai-driven-attack-breached-its-export-permit-system.md",
   "items": [
     {
-      "id": "17ljsvn000",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "filePath": "bleepingcomp/pages/2026/12/01/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic.md",
-      "committedAt": "2026-12-01T13:01:23.183-05:00",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic"
+      "id": "xkdm5a0000",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "filePath": "bleepingcomp/pages/2026/12/01/canada-says-ai-driven-attack-breached-its-export-permit-system.md",
+      "committedAt": "2026-12-01T14:01:07.330-05:00",
+      "title": "Canada says AI-driven attack breached its export permit system"
     }
   ]
 }
