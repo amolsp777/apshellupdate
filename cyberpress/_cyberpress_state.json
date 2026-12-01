@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T00:00:34.915-06:00",
-  "lastLink": "https://cyberpress.org/ultramob-spyware-android-and-iphones/",
-  "lastId": "141rnja000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/ultramob-spyware-infects-android-and-iphones-to-steal-photos-contacts-and-locati.md",
+  "updatedAt": "2026-12-01T00:00:37.531-06:00",
+  "lastLink": "https://cyberpress.org/claude-ai-nists-quantum-safe-standards/",
+  "lastId": "8wxayf0000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/claude-ai-finds-theoretical-weakness-in-cryptography-used-by-nists-quantum-safe-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1180,6 +1180,13 @@
       "filePath": "cyberpress/pages/2026/12/01/ultramob-spyware-infects-android-and-iphones-to-steal-photos-contacts-and-locati.md",
       "committedAt": "2026-12-01T00:00:34.915-06:00",
       "title": "UltraMob Spyware Infects Android and iPhones to Steal Photos, Contacts and Location Data"
+    },
+    {
+      "id": "8wxayf0000",
+      "link": "https://cyberpress.org/claude-ai-nists-quantum-safe-standards/",
+      "filePath": "cyberpress/pages/2026/12/01/claude-ai-finds-theoretical-weakness-in-cryptography-used-by-nists-quantum-safe-.md",
+      "committedAt": "2026-12-01T00:00:37.531-06:00",
+      "title": "Claude AI Finds Theoretical Weakness in Cryptography Used by NIST’s Quantum-Safe Standards"
     }
   ]
 }
