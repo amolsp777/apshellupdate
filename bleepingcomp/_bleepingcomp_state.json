@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:01:28.467-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-  "lastId": "1y35z5f000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department.md",
+  "updatedAt": "2026-12-01T16:01:28.898-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+  "lastId": "3s7qk30000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors.md",
   "items": [
     {
-      "id": "1y35z5f000",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "filePath": "bleepingcomp/pages/2026/12/01/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department.md",
-      "committedAt": "2026-12-01T15:01:28.467-05:00",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department"
+      "id": "3s7qk30000",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "filePath": "bleepingcomp/pages/2026/12/01/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors.md",
+      "committedAt": "2026-12-01T16:01:28.898-05:00",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors"
     }
   ]
 }
