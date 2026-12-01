@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:01:34.798-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-  "lastId": "1dv76uj000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/japans-largest-power-company-jera-hacked-operations-unaffected.md",
+  "updatedAt": "2026-12-01T11:01:29.886-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+  "lastId": "160sfsj000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/why-the-service-desk-must-rethink-identity-verification.md",
   "items": [
     {
-      "id": "1dv76uj000",
-      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "filePath": "bleepingcomp/pages/2026/12/01/japans-largest-power-company-jera-hacked-operations-unaffected.md",
-      "committedAt": "2026-12-01T10:01:34.798-05:00",
-      "title": "Japan's largest power company JERA hacked, operations unaffected"
+      "id": "160sfsj000",
+      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "filePath": "bleepingcomp/pages/2026/12/01/why-the-service-desk-must-rethink-identity-verification.md",
+      "committedAt": "2026-12-01T11:01:29.886-05:00",
+      "title": "Why the Service Desk Must Rethink Identity Verification"
     }
   ]
 }
