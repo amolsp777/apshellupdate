@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T00:00:37.531-06:00",
-  "lastLink": "https://cyberpress.org/claude-ai-nists-quantum-safe-standards/",
-  "lastId": "8wxayf0000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/claude-ai-finds-theoretical-weakness-in-cryptography-used-by-nists-quantum-safe-.md",
+  "updatedAt": "2026-12-01T01:00:36.834-06:00",
+  "lastLink": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
+  "lastId": "nn04vl0000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1187,6 +1187,13 @@
       "filePath": "cyberpress/pages/2026/12/01/claude-ai-finds-theoretical-weakness-in-cryptography-used-by-nists-quantum-safe-.md",
       "committedAt": "2026-12-01T00:00:37.531-06:00",
       "title": "Claude AI Finds Theoretical Weakness in Cryptography Used by NIST’s Quantum-Safe Standards"
+    },
+    {
+      "id": "nn04vl0000",
+      "link": "https://cyberpress.org/fb-ai-software-updates-breach-networks/",
+      "filePath": "cyberpress/pages/2026/12/01/fbi-warns-hackers-are-using-ai-stolen-credentials-and-malicious-software-updates.md",
+      "committedAt": "2026-12-01T01:00:36.834-06:00",
+      "title": "FBI Warns Hackers Are Using AI, Stolen Credentials, and Malicious Software Updates to Breach Networks"
     }
   ]
 }
