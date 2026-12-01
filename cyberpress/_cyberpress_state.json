@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T01:00:44.454-06:00",
-  "lastLink": "https://cyberpress.org/gta-vi-scam-steals-passwords/",
-  "lastId": "idwgwa0000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-lure-gta-vi-fans-with-fake-pc-streaming-app-then-install-password-steali.md",
+  "updatedAt": "2026-12-01T01:00:47.009-06:00",
+  "lastLink": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/",
+  "lastId": "1qxjmcu000",
+  "lastFilePath": "cyberpress/pages/2026/12/01/hackers-steal-50000-ai-and-cloud-keys-then-use-victims-accounts-to-fund-more-cyb.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1215,6 +1215,13 @@
       "filePath": "cyberpress/pages/2026/12/01/hackers-lure-gta-vi-fans-with-fake-pc-streaming-app-then-install-password-steali.md",
       "committedAt": "2026-12-01T01:00:44.454-06:00",
       "title": "Hackers Lure GTA VI Fans With Fake PC Streaming App, Then Install Password-Stealing Malware"
+    },
+    {
+      "id": "1qxjmcu000",
+      "link": "https://cyberpress.org/50000-stolen-keys-fuel-cyberattacks/",
+      "filePath": "cyberpress/pages/2026/12/01/hackers-steal-50000-ai-and-cloud-keys-then-use-victims-accounts-to-fund-more-cyb.md",
+      "committedAt": "2026-12-01T01:00:47.009-06:00",
+      "title": "Hackers Steal 50,000 AI and Cloud Keys, Then Use Victims’ Accounts to Fund More Cyberattacks"
     }
   ]
 }
