@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T12:01:23.433-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-  "lastId": "fkrvk10000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-se.md",
+  "updatedAt": "2026-12-01T13:01:23.183-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+  "lastId": "17ljsvn000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/01/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic.md",
   "items": [
     {
-      "id": "fkrvk10000",
-      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "filePath": "bleepingcomp/pages/2026/12/01/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-se.md",
-      "committedAt": "2026-12-01T12:01:23.433-05:00",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history"
+      "id": "17ljsvn000",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "filePath": "bleepingcomp/pages/2026/12/01/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic.md",
+      "committedAt": "2026-12-01T13:01:23.183-05:00",
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic"
     }
   ]
 }
