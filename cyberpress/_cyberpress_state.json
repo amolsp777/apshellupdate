@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:00:35.315-06:00",
-  "lastLink": "https://cyberpress.org/ai-assisted-linux-breach-exposes-data/",
-  "lastId": "1hmb88d000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/ai-assisted-hackers-access-customer-data-within-minutes-of-breaking-into-linux-s.md",
+  "updatedAt": "2026-12-01T23:00:37.910-06:00",
+  "lastLink": "https://cyberpress.org/hackers-hijack-android-streamers/",
+  "lastId": "1d3axju000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-hijack-android-tv-boxes-to-secretly-sell-owners-internet-access.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1278,6 +1278,13 @@
       "filePath": "cyberpress/pages/2026/12/02/ai-assisted-hackers-access-customer-data-within-minutes-of-breaking-into-linux-s.md",
       "committedAt": "2026-12-01T23:00:35.315-06:00",
       "title": "AI-Assisted Hackers Access Customer Data Within Minutes of Breaking Into Linux Servers"
+    },
+    {
+      "id": "1d3axju000",
+      "link": "https://cyberpress.org/hackers-hijack-android-streamers/",
+      "filePath": "cyberpress/pages/2026/12/02/hackers-hijack-android-tv-boxes-to-secretly-sell-owners-internet-access.md",
+      "committedAt": "2026-12-01T23:00:37.910-06:00",
+      "title": "Hackers Hijack Android TV Boxes to Secretly Sell Owners’ Internet Access"
     }
   ]
 }
