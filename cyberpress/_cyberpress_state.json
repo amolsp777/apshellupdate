@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T00:00:56.263-06:00",
-  "lastLink": "https://cyberpress.org/best-edr-solutions-for-small-businesses/",
-  "lastId": "12mdqoj000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/top-10-best-edr-solutions-for-small-businesses-in-2027.md",
+  "updatedAt": "2026-12-02T00:00:58.638-06:00",
+  "lastLink": "https://cyberpress.org/citizen-lab-exposes-protopterus/",
+  "lastId": "spfb5o0000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/citizen-lab-uncovers-protopterus-windows-spyware-that-steals-files-and-records-a.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1341,6 +1341,13 @@
       "filePath": "cyberpress/pages/2026/12/02/top-10-best-edr-solutions-for-small-businesses-in-2027.md",
       "committedAt": "2026-12-02T00:00:56.263-06:00",
       "title": "Top 10 Best EDR Solutions for Small Businesses in 2027"
+    },
+    {
+      "id": "spfb5o0000",
+      "link": "https://cyberpress.org/citizen-lab-exposes-protopterus/",
+      "filePath": "cyberpress/pages/2026/12/02/citizen-lab-uncovers-protopterus-windows-spyware-that-steals-files-and-records-a.md",
+      "committedAt": "2026-12-02T00:00:58.638-06:00",
+      "title": "Citizen Lab Uncovers Protopterus Windows Spyware That Steals Files and Records Audio"
     }
   ]
 }
