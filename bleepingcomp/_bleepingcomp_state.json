@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T15:01:01.303-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-  "lastId": "rsv31i0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data.md",
+  "updatedAt": "2026-12-02T16:01:01.247-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+  "lastId": "18eodu2000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/new-tzrat-android-malware-silently-livestreams-victims-screens.md",
   "items": [
     {
-      "id": "rsv31i0000",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "filePath": "bleepingcomp/pages/2026/12/02/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data.md",
-      "committedAt": "2026-12-02T15:01:01.303-05:00",
-      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
+      "id": "18eodu2000",
+      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "filePath": "bleepingcomp/pages/2026/12/02/new-tzrat-android-malware-silently-livestreams-victims-screens.md",
+      "committedAt": "2026-12-02T16:01:01.247-05:00",
+      "title": "New TZRat Android malware silently livestreams victims’ screens"
     }
   ]
 }
