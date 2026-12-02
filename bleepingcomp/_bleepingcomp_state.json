@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T07:01:11.499-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-  "lastId": "bbz8t30000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/hpe-warns-of-hardcoded-credentials-in-networking-cop-platform.md",
+  "updatedAt": "2026-12-02T09:01:11.622-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+  "lastId": "ebwzem0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/whatsapp-blocks-logins-on-iphones-running-older-ios-versions.md",
   "items": [
     {
-      "id": "bbz8t30000",
-      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "filePath": "bleepingcomp/pages/2026/12/02/hpe-warns-of-hardcoded-credentials-in-networking-cop-platform.md",
-      "committedAt": "2026-12-02T07:01:11.499-05:00",
-      "title": "HPE warns of hardcoded credentials in Networking COP platform"
+      "id": "ebwzem0000",
+      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "filePath": "bleepingcomp/pages/2026/12/02/whatsapp-blocks-logins-on-iphones-running-older-ios-versions.md",
+      "committedAt": "2026-12-02T09:01:11.622-05:00",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions"
     }
   ]
 }
