@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T23:00:37.910-06:00",
-  "lastLink": "https://cyberpress.org/hackers-hijack-android-streamers/",
-  "lastId": "1d3axju000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-hijack-android-tv-boxes-to-secretly-sell-owners-internet-access.md",
+  "updatedAt": "2026-12-02T00:00:38.735-06:00",
+  "lastLink": "https://cyberpress.org/whatsapp-warns-iphone-malware-attacks/",
+  "lastId": "19c3qo8000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/whatsapp-warns-iphone-users-of-malware-attacks-that-can-hijack-accounts-by-visit.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1285,6 +1285,13 @@
       "filePath": "cyberpress/pages/2026/12/02/hackers-hijack-android-tv-boxes-to-secretly-sell-owners-internet-access.md",
       "committedAt": "2026-12-01T23:00:37.910-06:00",
       "title": "Hackers Hijack Android TV Boxes to Secretly Sell Owners’ Internet Access"
+    },
+    {
+      "id": "19c3qo8000",
+      "link": "https://cyberpress.org/whatsapp-warns-iphone-malware-attacks/",
+      "filePath": "cyberpress/pages/2026/12/02/whatsapp-warns-iphone-users-of-malware-attacks-that-can-hijack-accounts-by-visit.md",
+      "committedAt": "2026-12-02T00:00:38.735-06:00",
+      "title": "WhatsApp Warns iPhone Users of Malware Attacks That Can Hijack Accounts by Visiting Websites"
     }
   ]
 }
