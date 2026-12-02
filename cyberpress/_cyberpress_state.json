@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:00:54.062-06:00",
-  "lastLink": "https://cyberpress.org/openssl-4-1-1-released-security-updates/",
-  "lastId": "179s1e0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/openssl-411-released-with-security-updates-for-tls-quic-and-encryption-vulnerabi.md",
+  "updatedAt": "2026-12-02T04:00:56.530-06:00",
+  "lastLink": "https://cyberpress.org/pavokwiloader-hijacks-browsers/",
+  "lastId": "1f3d71y000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/researchers-warn-pavokwiloader-malware-can-secretly-hijack-browsers-and-steal-pa.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1376,6 +1376,13 @@
       "filePath": "cyberpress/pages/2026/12/02/openssl-411-released-with-security-updates-for-tls-quic-and-encryption-vulnerabi.md",
       "committedAt": "2026-12-02T04:00:54.062-06:00",
       "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities"
+    },
+    {
+      "id": "1f3d71y000",
+      "link": "https://cyberpress.org/pavokwiloader-hijacks-browsers/",
+      "filePath": "cyberpress/pages/2026/12/02/researchers-warn-pavokwiloader-malware-can-secretly-hijack-browsers-and-steal-pa.md",
+      "committedAt": "2026-12-02T04:00:56.530-06:00",
+      "title": "Researchers Warn PavokwiLoader Malware Can Secretly Hijack Browsers and Steal Passwords"
     }
   ]
 }
