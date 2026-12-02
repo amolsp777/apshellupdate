@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:00:35.020-06:00",
-  "lastLink": "https://cyberpress.org/fake-vcs-hijack-wallets/",
-  "lastId": "z4vw1j0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/fake-venture-capitalists-trick-tech-startups-into-giving-up-crypto-wallet-access.md",
+  "updatedAt": "2026-12-02T06:00:37.652-06:00",
+  "lastLink": "https://cyberpress.org/ai-account-hijacks-outlast-resets/",
+  "lastId": "13blvuc000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-can-hijack-ai-accounts-even-after-password-resets-and-run-up-charges.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1397,6 +1397,13 @@
       "filePath": "cyberpress/pages/2026/12/02/fake-venture-capitalists-trick-tech-startups-into-giving-up-crypto-wallet-access.md",
       "committedAt": "2026-12-02T06:00:35.020-06:00",
       "title": "Fake Venture Capitalists Trick Tech Startups Into Giving Up Crypto Wallet Access"
+    },
+    {
+      "id": "13blvuc000",
+      "link": "https://cyberpress.org/ai-account-hijacks-outlast-resets/",
+      "filePath": "cyberpress/pages/2026/12/02/hackers-can-hijack-ai-accounts-even-after-password-resets-and-run-up-charges.md",
+      "committedAt": "2026-12-02T06:00:37.652-06:00",
+      "title": "Hackers Can Hijack AI Accounts Even After Password Resets and Run Up Charges"
     }
   ]
 }
