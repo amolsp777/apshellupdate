@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:00:51.594-06:00",
-  "lastLink": "https://cyberpress.org/hackers-hack-breachforums/",
-  "lastId": "14xpu0c000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-hack-breachforums-leaking-711000-email-addresses-and-password-hashes.md",
+  "updatedAt": "2026-12-02T04:00:54.062-06:00",
+  "lastLink": "https://cyberpress.org/openssl-4-1-1-released-security-updates/",
+  "lastId": "179s1e0000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/openssl-411-released-with-security-updates-for-tls-quic-and-encryption-vulnerabi.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1369,6 +1369,13 @@
       "filePath": "cyberpress/pages/2026/12/02/hackers-hack-breachforums-leaking-711000-email-addresses-and-password-hashes.md",
       "committedAt": "2026-12-02T04:00:51.594-06:00",
       "title": "Hackers Hack BreachForums, Leaking 711,000 Email Addresses and Password Hashes"
+    },
+    {
+      "id": "179s1e0000",
+      "link": "https://cyberpress.org/openssl-4-1-1-released-security-updates/",
+      "filePath": "cyberpress/pages/2026/12/02/openssl-411-released-with-security-updates-for-tls-quic-and-encryption-vulnerabi.md",
+      "committedAt": "2026-12-02T04:00:54.062-06:00",
+      "title": "OpenSSL 4.1.1 Released With Security Updates for TLS, QUIC and Encryption Vulnerabilities"
     }
   ]
 }
