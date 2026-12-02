@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:00:37.652-06:00",
-  "lastLink": "https://cyberpress.org/ai-account-hijacks-outlast-resets/",
-  "lastId": "13blvuc000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-can-hijack-ai-accounts-even-after-password-resets-and-run-up-charges.md",
+  "updatedAt": "2026-12-02T08:00:34.948-06:00",
+  "lastLink": "https://cyberpress.org/google-strengthens-android-security/",
+  "lastId": "1qdelv5000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/google-strengthens-android-security-with-ai-scam-detection-and-advanced-protecti.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1404,6 +1404,13 @@
       "filePath": "cyberpress/pages/2026/12/02/hackers-can-hijack-ai-accounts-even-after-password-resets-and-run-up-charges.md",
       "committedAt": "2026-12-02T06:00:37.652-06:00",
       "title": "Hackers Can Hijack AI Accounts Even After Password Resets and Run Up Charges"
+    },
+    {
+      "id": "1qdelv5000",
+      "link": "https://cyberpress.org/google-strengthens-android-security/",
+      "filePath": "cyberpress/pages/2026/12/02/google-strengthens-android-security-with-ai-scam-detection-and-advanced-protecti.md",
+      "committedAt": "2026-12-02T08:00:34.948-06:00",
+      "title": "Google Strengthens Android Security With AI Scam Detection and Advanced Protection Features"
     }
   ]
 }
