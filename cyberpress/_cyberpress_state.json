@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T08:00:35.683-06:00",
-  "lastLink": "https://cyberpress.org/microsoft-windows-server-flaw/",
-  "lastId": "17p6hgc000",
-  "lastFilePath": "cyberpress/pages/2026/12/01/microsoft-windows-server-flaw-could-let-hackers-bypass-ldap-signing-and-take-ove.md",
+  "updatedAt": "2026-12-01T23:00:35.315-06:00",
+  "lastLink": "https://cyberpress.org/ai-assisted-linux-breach-exposes-data/",
+  "lastId": "1hmb88d000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/ai-assisted-hackers-access-customer-data-within-minutes-of-breaking-into-linux-s.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1271,6 +1271,13 @@
       "filePath": "cyberpress/pages/2026/12/01/microsoft-windows-server-flaw-could-let-hackers-bypass-ldap-signing-and-take-ove.md",
       "committedAt": "2026-12-01T08:00:35.683-06:00",
       "title": "Microsoft Windows Server Flaw Could Let Hackers Bypass LDAP Signing and Take Over Entire Domains"
+    },
+    {
+      "id": "1hmb88d000",
+      "link": "https://cyberpress.org/ai-assisted-linux-breach-exposes-data/",
+      "filePath": "cyberpress/pages/2026/12/02/ai-assisted-hackers-access-customer-data-within-minutes-of-breaking-into-linux-s.md",
+      "committedAt": "2026-12-01T23:00:35.315-06:00",
+      "title": "AI-Assisted Hackers Access Customer Data Within Minutes of Breaking Into Linux Servers"
     }
   ]
 }
