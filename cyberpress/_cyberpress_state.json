@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:00:41.910-06:00",
-  "lastLink": "https://cyberpress.org/openai-brings-gpt-6-cyber-aws-bedrock/",
-  "lastId": "17rgqv0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/openai-brings-gpt-6-cyber-to-aws-bedrock-to-help-businesses-detect-and-fix-secur.md",
+  "updatedAt": "2026-12-02T04:00:51.594-06:00",
+  "lastLink": "https://cyberpress.org/hackers-hack-breachforums/",
+  "lastId": "14xpu0c000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/hackers-hack-breachforums-leaking-711000-email-addresses-and-password-hashes.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1362,6 +1362,13 @@
       "filePath": "cyberpress/pages/2026/12/02/openai-brings-gpt-6-cyber-to-aws-bedrock-to-help-businesses-detect-and-fix-secur.md",
       "committedAt": "2026-12-02T03:00:41.910-06:00",
       "title": "OpenAI Brings GPT-6 Cyber to AWS Bedrock to Help Businesses Detect and Fix Security Vulnerabilities"
+    },
+    {
+      "id": "14xpu0c000",
+      "link": "https://cyberpress.org/hackers-hack-breachforums/",
+      "filePath": "cyberpress/pages/2026/12/02/hackers-hack-breachforums-leaking-711000-email-addresses-and-password-hashes.md",
+      "committedAt": "2026-12-02T04:00:51.594-06:00",
+      "title": "Hackers Hack BreachForums, Leaking 711,000 Email Addresses and Password Hashes"
     }
   ]
 }
