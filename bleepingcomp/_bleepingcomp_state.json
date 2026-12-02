@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T09:01:11.622-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-  "lastId": "ebwzem0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/whatsapp-blocks-logins-on-iphones-running-older-ios-versions.md",
+  "updatedAt": "2026-12-02T12:01:13.586-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+  "lastId": "10j98da000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/pcloud-confirms-hackers-accessed-encrypted-password-vaults.md",
   "items": [
     {
-      "id": "ebwzem0000",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "filePath": "bleepingcomp/pages/2026/12/02/whatsapp-blocks-logins-on-iphones-running-older-ios-versions.md",
-      "committedAt": "2026-12-02T09:01:11.622-05:00",
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions"
+      "id": "10j98da000",
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "filePath": "bleepingcomp/pages/2026/12/02/pcloud-confirms-hackers-accessed-encrypted-password-vaults.md",
+      "committedAt": "2026-12-02T12:01:13.586-05:00",
+      "title": "pCloud confirms hackers accessed encrypted password vaults"
     }
   ]
 }
