@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T13:01:14.551-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-  "lastId": "1dysz8e000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/ai-agents-are-turning-the-open-web-into-a-checkpoint-web.md",
+  "updatedAt": "2026-12-02T15:01:01.303-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+  "lastId": "rsv31i0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data.md",
   "items": [
     {
-      "id": "1dysz8e000",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "filePath": "bleepingcomp/pages/2026/12/02/ai-agents-are-turning-the-open-web-into-a-checkpoint-web.md",
-      "committedAt": "2026-12-02T13:01:14.551-05:00",
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web"
+      "id": "rsv31i0000",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "filePath": "bleepingcomp/pages/2026/12/02/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data.md",
+      "committedAt": "2026-12-02T15:01:01.303-05:00",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data"
     }
   ]
 }
