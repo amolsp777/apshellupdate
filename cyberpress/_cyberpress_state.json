@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T00:00:38.735-06:00",
-  "lastLink": "https://cyberpress.org/whatsapp-warns-iphone-malware-attacks/",
-  "lastId": "19c3qo8000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/whatsapp-warns-iphone-users-of-malware-attacks-that-can-hijack-accounts-by-visit.md",
+  "updatedAt": "2026-12-02T00:00:41.169-06:00",
+  "lastLink": "https://cyberpress.org/node-js-24-23-0-lts-http-validation-and-tls-security/",
+  "lastId": "1sepcyz000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/nodejs-24230-lts-released-with-improved-http-validation-and-tls-security.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1292,6 +1292,13 @@
       "filePath": "cyberpress/pages/2026/12/02/whatsapp-warns-iphone-users-of-malware-attacks-that-can-hijack-accounts-by-visit.md",
       "committedAt": "2026-12-02T00:00:38.735-06:00",
       "title": "WhatsApp Warns iPhone Users of Malware Attacks That Can Hijack Accounts by Visiting Websites"
+    },
+    {
+      "id": "1sepcyz000",
+      "link": "https://cyberpress.org/node-js-24-23-0-lts-http-validation-and-tls-security/",
+      "filePath": "cyberpress/pages/2026/12/02/nodejs-24230-lts-released-with-improved-http-validation-and-tls-security.md",
+      "committedAt": "2026-12-02T00:00:41.169-06:00",
+      "title": "Node.js 24.23.0 LTS Released With Improved HTTP Validation and TLS Security"
     }
   ]
 }
