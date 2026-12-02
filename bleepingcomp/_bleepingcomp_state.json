@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T06:01:17.500-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-  "lastId": "ueqsxv0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/fbi-warns-of-scammers-impersonating-european-venture-capitalists.md",
+  "updatedAt": "2026-12-02T07:01:11.499-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+  "lastId": "bbz8t30000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/hpe-warns-of-hardcoded-credentials-in-networking-cop-platform.md",
   "items": [
     {
-      "id": "ueqsxv0000",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "filePath": "bleepingcomp/pages/2026/12/02/fbi-warns-of-scammers-impersonating-european-venture-capitalists.md",
-      "committedAt": "2026-12-02T06:01:17.500-05:00",
-      "title": "FBI warns of scammers impersonating European venture capitalists"
+      "id": "bbz8t30000",
+      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "filePath": "bleepingcomp/pages/2026/12/02/hpe-warns-of-hardcoded-credentials-in-networking-cop-platform.md",
+      "committedAt": "2026-12-02T07:01:11.499-05:00",
+      "title": "HPE warns of hardcoded credentials in Networking COP platform"
     }
   ]
 }
