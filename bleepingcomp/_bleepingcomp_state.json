@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T12:01:13.586-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-  "lastId": "10j98da000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/pcloud-confirms-hackers-accessed-encrypted-password-vaults.md",
+  "updatedAt": "2026-12-02T13:01:14.551-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+  "lastId": "1dysz8e000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/ai-agents-are-turning-the-open-web-into-a-checkpoint-web.md",
   "items": [
     {
-      "id": "10j98da000",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "filePath": "bleepingcomp/pages/2026/12/02/pcloud-confirms-hackers-accessed-encrypted-password-vaults.md",
-      "committedAt": "2026-12-02T12:01:13.586-05:00",
-      "title": "pCloud confirms hackers accessed encrypted password vaults"
+      "id": "1dysz8e000",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "filePath": "bleepingcomp/pages/2026/12/02/ai-agents-are-turning-the-open-web-into-a-checkpoint-web.md",
+      "committedAt": "2026-12-02T13:01:14.551-05:00",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web"
     }
   ]
 }
