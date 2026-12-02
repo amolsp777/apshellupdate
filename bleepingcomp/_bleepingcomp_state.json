@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T17:00:54.849-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-  "lastId": "1ucngv2000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/01/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates.md",
+  "updatedAt": "2026-12-02T04:01:22.468-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+  "lastId": "ki85t80000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/google-upgrades-android-security-and-scam-protection-features.md",
   "items": [
     {
-      "id": "1ucngv2000",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "filePath": "bleepingcomp/pages/2026/12/01/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates.md",
-      "committedAt": "2026-12-01T17:00:54.849-05:00",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates"
+      "id": "ki85t80000",
+      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "filePath": "bleepingcomp/pages/2026/12/02/google-upgrades-android-security-and-scam-protection-features.md",
+      "committedAt": "2026-12-02T04:01:22.468-05:00",
+      "title": "Google upgrades Android security and scam protection features"
     }
   ]
 }
