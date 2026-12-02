@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T00:00:58.638-06:00",
-  "lastLink": "https://cyberpress.org/citizen-lab-exposes-protopterus/",
-  "lastId": "spfb5o0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/citizen-lab-uncovers-protopterus-windows-spyware-that-steals-files-and-records-a.md",
+  "updatedAt": "2026-12-02T03:00:39.448-06:00",
+  "lastLink": "https://cyberpress.org/cisa-flags-critical-rejetto-hfs-vulnerability/",
+  "lastId": "ydghdb0000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/cisa-flags-critical-rejetto-hfs-vulnerability-used-in-attacks-targeting-check-po.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1348,6 +1348,13 @@
       "filePath": "cyberpress/pages/2026/12/02/citizen-lab-uncovers-protopterus-windows-spyware-that-steals-files-and-records-a.md",
       "committedAt": "2026-12-02T00:00:58.638-06:00",
       "title": "Citizen Lab Uncovers Protopterus Windows Spyware That Steals Files and Records Audio"
+    },
+    {
+      "id": "ydghdb0000",
+      "link": "https://cyberpress.org/cisa-flags-critical-rejetto-hfs-vulnerability/",
+      "filePath": "cyberpress/pages/2026/12/02/cisa-flags-critical-rejetto-hfs-vulnerability-used-in-attacks-targeting-check-po.md",
+      "committedAt": "2026-12-02T03:00:39.448-06:00",
+      "title": "CISA Flags Critical Rejetto HFS Vulnerability Used in Attacks Targeting Check Point Servers"
     }
   ]
 }
