@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T03:00:39.448-06:00",
-  "lastLink": "https://cyberpress.org/cisa-flags-critical-rejetto-hfs-vulnerability/",
-  "lastId": "ydghdb0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/cisa-flags-critical-rejetto-hfs-vulnerability-used-in-attacks-targeting-check-po.md",
+  "updatedAt": "2026-12-02T03:00:41.910-06:00",
+  "lastLink": "https://cyberpress.org/openai-brings-gpt-6-cyber-aws-bedrock/",
+  "lastId": "17rgqv0000",
+  "lastFilePath": "cyberpress/pages/2026/12/02/openai-brings-gpt-6-cyber-to-aws-bedrock-to-help-businesses-detect-and-fix-secur.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1355,6 +1355,13 @@
       "filePath": "cyberpress/pages/2026/12/02/cisa-flags-critical-rejetto-hfs-vulnerability-used-in-attacks-targeting-check-po.md",
       "committedAt": "2026-12-02T03:00:39.448-06:00",
       "title": "CISA Flags Critical Rejetto HFS Vulnerability Used in Attacks Targeting Check Point Servers"
+    },
+    {
+      "id": "17rgqv0000",
+      "link": "https://cyberpress.org/openai-brings-gpt-6-cyber-aws-bedrock/",
+      "filePath": "cyberpress/pages/2026/12/02/openai-brings-gpt-6-cyber-to-aws-bedrock-to-help-businesses-detect-and-fix-secur.md",
+      "committedAt": "2026-12-02T03:00:41.910-06:00",
+      "title": "OpenAI Brings GPT-6 Cyber to AWS Bedrock to Help Businesses Detect and Fix Security Vulnerabilities"
     }
   ]
 }
