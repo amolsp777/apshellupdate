@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T16:01:01.247-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-  "lastId": "18eodu2000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/new-tzrat-android-malware-silently-livestreams-victims-screens.md",
+  "updatedAt": "2026-12-02T17:01:13.392-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+  "lastId": "m2d1h60000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/foxconn-confirms-security-breach-after-hackers-demand-15-million.md",
   "items": [
     {
-      "id": "18eodu2000",
-      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "filePath": "bleepingcomp/pages/2026/12/02/new-tzrat-android-malware-silently-livestreams-victims-screens.md",
-      "committedAt": "2026-12-02T16:01:01.247-05:00",
-      "title": "New TZRat Android malware silently livestreams victims’ screens"
+      "id": "m2d1h60000",
+      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "filePath": "bleepingcomp/pages/2026/12/02/foxconn-confirms-security-breach-after-hackers-demand-15-million.md",
+      "committedAt": "2026-12-02T17:01:13.392-05:00",
+      "title": "Foxconn confirms security breach after hackers demand $15 million"
     }
   ]
 }
