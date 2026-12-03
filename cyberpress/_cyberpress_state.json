@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:00:44.191-06:00",
-  "lastLink": "https://cyberpress.org/microsoft-ad-rms-trust-flaw/",
-  "lastId": "ozykhw0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/microsoft-ad-rms-trust-flaw-could-let-hackers-forge-user-identities-and-access-c.md",
+  "updatedAt": "2026-12-03T07:00:34.693-06:00",
+  "lastLink": "https://cyberpress.org/axios-security-flaws-could-leak-authentication-tokens-and-crash-node-js-servers/",
+  "lastId": "wfhvmf0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/axios-security-flaws-could-leak-authentication-tokens-and-crash-nodejs-servers.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1586,6 +1586,13 @@
       "filePath": "cyberpress/pages/2026/12/03/microsoft-ad-rms-trust-flaw-could-let-hackers-forge-user-identities-and-access-c.md",
       "committedAt": "2026-12-03T06:00:44.191-06:00",
       "title": "Microsoft AD RMS Trust Flaw Could Let Hackers Forge User Identities and Access Confidential Documents"
+    },
+    {
+      "id": "wfhvmf0000",
+      "link": "https://cyberpress.org/axios-security-flaws-could-leak-authentication-tokens-and-crash-node-js-servers/",
+      "filePath": "cyberpress/pages/2026/12/03/axios-security-flaws-could-leak-authentication-tokens-and-crash-nodejs-servers.md",
+      "committedAt": "2026-12-03T07:00:34.693-06:00",
+      "title": "Axios Security Flaws Could Leak Authentication Tokens and Crash Node.js Servers"
     }
   ]
 }
