@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:00:59.244-06:00",
-  "lastLink": "https://cyberpress.org/ai-hacker-targets-perplexity/",
-  "lastId": "12eiqy0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/ai-hacker-hits-perplexity-with-48000-requests-in-13-minutes-to-steal-cloud-crede.md",
+  "updatedAt": "2026-12-03T01:00:35.521-06:00",
+  "lastLink": "https://cyberpress.org/node-js-22-x-24-x-and-26-x-versions/",
+  "lastId": "idmhgu0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/nodejs-warns-of-high-severity-security-vulnerabilities-across-22x-24x-and-26x-ve.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1488,6 +1488,13 @@
       "filePath": "cyberpress/pages/2026/12/03/ai-hacker-hits-perplexity-with-48000-requests-in-13-minutes-to-steal-cloud-crede.md",
       "committedAt": "2026-12-03T00:00:59.244-06:00",
       "title": "AI Hacker Hits Perplexity With 48,000 Requests in 13 Minutes to Steal Cloud Credentials"
+    },
+    {
+      "id": "idmhgu0000",
+      "link": "https://cyberpress.org/node-js-22-x-24-x-and-26-x-versions/",
+      "filePath": "cyberpress/pages/2026/12/03/nodejs-warns-of-high-severity-security-vulnerabilities-across-22x-24x-and-26x-ve.md",
+      "committedAt": "2026-12-03T01:00:35.521-06:00",
+      "title": "Node.js Warns of High-Severity Security Vulnerabilities Across 22.x, 24.x and 26.x Versions"
     }
   ]
 }
