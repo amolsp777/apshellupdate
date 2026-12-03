@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:01:06.095-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-  "lastId": "13pimcz000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants.md",
+  "updatedAt": "2026-12-03T11:01:44.795-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+  "lastId": "1k171fi000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/how-attackers-are-adapting-clickfix-into-longer-attack-chains.md",
   "items": [
     {
-      "id": "13pimcz000",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "filePath": "bleepingcomp/pages/2026/12/03/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants.md",
-      "committedAt": "2026-12-03T10:01:06.095-05:00",
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants"
+      "id": "1k171fi000",
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "filePath": "bleepingcomp/pages/2026/12/03/how-attackers-are-adapting-clickfix-into-longer-attack-chains.md",
+      "committedAt": "2026-12-03T11:01:44.795-05:00",
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains"
     }
   ]
 }
