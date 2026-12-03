@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:01:11.678-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-  "lastId": "usgn6u0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/microsoft-november-windows-updates-break-autodesk-cloud-sync.md",
+  "updatedAt": "2026-12-03T07:01:06.335-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+  "lastId": "1pejjla000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/uk-announces-ransomware-payment-ban-for-public-sector-orgs.md",
   "items": [
     {
-      "id": "usgn6u0000",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "filePath": "bleepingcomp/pages/2026/12/03/microsoft-november-windows-updates-break-autodesk-cloud-sync.md",
-      "committedAt": "2026-12-03T06:01:11.678-05:00",
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync"
+      "id": "1pejjla000",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "filePath": "bleepingcomp/pages/2026/12/03/uk-announces-ransomware-payment-ban-for-public-sector-orgs.md",
+      "committedAt": "2026-12-03T07:01:06.335-05:00",
+      "title": "UK announces ransomware payment ban for public sector orgs"
     }
   ]
 }
