@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:00:35.521-06:00",
-  "lastLink": "https://cyberpress.org/node-js-22-x-24-x-and-26-x-versions/",
-  "lastId": "idmhgu0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/nodejs-warns-of-high-severity-security-vulnerabilities-across-22x-24x-and-26x-ve.md",
+  "updatedAt": "2026-12-03T01:00:38.209-06:00",
+  "lastLink": "https://cyberpress.org/django4shell-flaw-geodjango/",
+  "lastId": "120vdr4000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/django4shell-flaw-could-let-hackers-execute-malicious-code-on-django-servers-thr.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1495,6 +1495,13 @@
       "filePath": "cyberpress/pages/2026/12/03/nodejs-warns-of-high-severity-security-vulnerabilities-across-22x-24x-and-26x-ve.md",
       "committedAt": "2026-12-03T01:00:35.521-06:00",
       "title": "Node.js Warns of High-Severity Security Vulnerabilities Across 22.x, 24.x and 26.x Versions"
+    },
+    {
+      "id": "120vdr4000",
+      "link": "https://cyberpress.org/django4shell-flaw-geodjango/",
+      "filePath": "cyberpress/pages/2026/12/03/django4shell-flaw-could-let-hackers-execute-malicious-code-on-django-servers-thr.md",
+      "committedAt": "2026-12-03T01:00:38.209-06:00",
+      "title": "Django4Shell Flaw Could Let Hackers Execute Malicious Code on Django Servers Through GeoDjango"
     }
   ]
 }
