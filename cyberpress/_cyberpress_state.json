@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:00:34.693-06:00",
-  "lastLink": "https://cyberpress.org/axios-security-flaws-could-leak-authentication-tokens-and-crash-node-js-servers/",
-  "lastId": "wfhvmf0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/axios-security-flaws-could-leak-authentication-tokens-and-crash-nodejs-servers.md",
+  "updatedAt": "2026-12-03T07:00:37.713-06:00",
+  "lastLink": "https://cyberpress.org/nsa-cisa-faster-encryption-upgrades/",
+  "lastId": "6q8ze10000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/nsa-cisa-and-tech-giants-urge-faster-encryption-upgrades-as-advanced-ai-exposes-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1593,6 +1593,13 @@
       "filePath": "cyberpress/pages/2026/12/03/axios-security-flaws-could-leak-authentication-tokens-and-crash-nodejs-servers.md",
       "committedAt": "2026-12-03T07:00:34.693-06:00",
       "title": "Axios Security Flaws Could Leak Authentication Tokens and Crash Node.js Servers"
+    },
+    {
+      "id": "6q8ze10000",
+      "link": "https://cyberpress.org/nsa-cisa-faster-encryption-upgrades/",
+      "filePath": "cyberpress/pages/2026/12/03/nsa-cisa-and-tech-giants-urge-faster-encryption-upgrades-as-advanced-ai-exposes-.md",
+      "committedAt": "2026-12-03T07:00:37.713-06:00",
+      "title": "NSA, CISA and Tech Giants Urge Faster Encryption Upgrades as Advanced AI Exposes Cryptographic Weaknesses"
     }
   ]
 }
