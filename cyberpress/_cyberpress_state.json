@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T01:00:40.766-06:00",
-  "lastLink": "https://cyberpress.org/nsa-future-quantum-decryption-attacks/",
-  "lastId": "1r7xrr0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/nsa-warns-hackers-are-harvesting-encrypted-data-for-future-quantum-decryption-at.md",
+  "updatedAt": "2026-12-03T03:00:35.150-06:00",
+  "lastLink": "https://cyberpress.org/google-rolls-out-android-17-update/",
+  "lastId": "macruy0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/google-rolls-out-android-17-update-with-usb-security-protection-and-safer-wi-fi-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1509,6 +1509,13 @@
       "filePath": "cyberpress/pages/2026/12/03/nsa-warns-hackers-are-harvesting-encrypted-data-for-future-quantum-decryption-at.md",
       "committedAt": "2026-12-03T01:00:40.766-06:00",
       "title": "NSA Warns Hackers Are Harvesting Encrypted Data for Future Quantum Decryption Attacks"
+    },
+    {
+      "id": "macruy0000",
+      "link": "https://cyberpress.org/google-rolls-out-android-17-update/",
+      "filePath": "cyberpress/pages/2026/12/03/google-rolls-out-android-17-update-with-usb-security-protection-and-safer-wi-fi-.md",
+      "committedAt": "2026-12-03T03:00:35.150-06:00",
+      "title": "Google Rolls Out Android 17 Update With USB Security Protection and Safer Wi-Fi Controls"
     }
   ]
 }
