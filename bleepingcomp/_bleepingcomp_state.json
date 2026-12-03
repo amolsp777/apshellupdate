@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:00:54.978-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-  "lastId": "1e6mc5s000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people.md",
+  "updatedAt": "2026-12-02T19:01:28.323-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+  "lastId": "wllc660000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/02/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials.md",
   "items": [
     {
-      "id": "1e6mc5s000",
-      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "filePath": "bleepingcomp/pages/2026/12/02/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people.md",
-      "committedAt": "2026-12-02T18:00:54.978-05:00",
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people"
+      "id": "wllc660000",
+      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "filePath": "bleepingcomp/pages/2026/12/02/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials.md",
+      "committedAt": "2026-12-02T19:01:28.323-05:00",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
     }
   ]
 }
