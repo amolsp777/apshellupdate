@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:00:37.639-06:00",
-  "lastLink": "https://cyberpress.org/fake-gta-launchers-steal/",
-  "lastId": "10ohuj0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-turn-fake-gta-vi-launchers-into-password-stealers-that-monitor-antivirus.md",
+  "updatedAt": "2026-12-03T05:00:40.255-06:00",
+  "lastLink": "https://cyberpress.org/blockchain-captchas-steal-passwords/",
+  "lastId": "v8ip2d0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-use-blockchain-powered-fake-captchas-to-steal-windows-and-mac-passwords.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1544,6 +1544,13 @@
       "filePath": "cyberpress/pages/2026/12/03/hackers-turn-fake-gta-vi-launchers-into-password-stealers-that-monitor-antivirus.md",
       "committedAt": "2026-12-03T05:00:37.639-06:00",
       "title": "Hackers Turn Fake GTA VI Launchers Into Password Stealers That Monitor Antivirus Defenses"
+    },
+    {
+      "id": "v8ip2d0000",
+      "link": "https://cyberpress.org/blockchain-captchas-steal-passwords/",
+      "filePath": "cyberpress/pages/2026/12/03/hackers-use-blockchain-powered-fake-captchas-to-steal-windows-and-mac-passwords.md",
+      "committedAt": "2026-12-03T05:00:40.255-06:00",
+      "title": "Hackers Use Blockchain-Powered Fake CAPTCHAs to Steal Windows and Mac Passwords"
     }
   ]
 }
