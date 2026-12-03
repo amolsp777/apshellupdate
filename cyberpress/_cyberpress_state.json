@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:00:37.809-06:00",
-  "lastLink": "https://cyberpress.org/critical-watchguard-flaws/",
-  "lastId": "xarpal0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/critical-watchguard-flaws-could-let-hackers-execute-malicious-code-on-windows-sy.md",
+  "updatedAt": "2026-12-03T05:00:34.851-06:00",
+  "lastLink": "https://cyberpress.org/wireshark-5-0-0-released/",
+  "lastId": "sln7fs0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/wireshark-500-released-with-process-level-packet-tracking-and-enhanced-network-a.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1530,6 +1530,13 @@
       "filePath": "cyberpress/pages/2026/12/03/critical-watchguard-flaws-could-let-hackers-execute-malicious-code-on-windows-sy.md",
       "committedAt": "2026-12-03T04:00:37.809-06:00",
       "title": "Critical WatchGuard Flaws Could Let Hackers Execute Malicious Code on Windows Systems"
+    },
+    {
+      "id": "sln7fs0000",
+      "link": "https://cyberpress.org/wireshark-5-0-0-released/",
+      "filePath": "cyberpress/pages/2026/12/03/wireshark-500-released-with-process-level-packet-tracking-and-enhanced-network-a.md",
+      "committedAt": "2026-12-03T05:00:34.851-06:00",
+      "title": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Analysis"
     }
   ]
 }
