@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:00:53.946-06:00",
-  "lastLink": "https://cyberpress.org/openssh-quantum-decryption-ssh-traffic/",
-  "lastId": "1o1jgfr000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/openssh-warns-of-quantum-decryption-risks-as-attackers-could-harvest-encrypted-s.md",
+  "updatedAt": "2026-12-03T00:00:56.677-06:00",
+  "lastLink": "https://cyberpress.org/crowdstrike-alternatives-edr-solutions/",
+  "lastId": "1rn1sxe000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/top-10-crowdstrike-alternatives-edr-solutions-in-2027.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1474,6 +1474,13 @@
       "filePath": "cyberpress/pages/2026/12/03/openssh-warns-of-quantum-decryption-risks-as-attackers-could-harvest-encrypted-s.md",
       "committedAt": "2026-12-03T00:00:53.946-06:00",
       "title": "OpenSSH Warns of Quantum Decryption Risks as Attackers Could Harvest Encrypted SSH Traffic for Future Attacks"
+    },
+    {
+      "id": "1rn1sxe000",
+      "link": "https://cyberpress.org/crowdstrike-alternatives-edr-solutions/",
+      "filePath": "cyberpress/pages/2026/12/03/top-10-crowdstrike-alternatives-edr-solutions-in-2027.md",
+      "committedAt": "2026-12-03T00:00:56.677-06:00",
+      "title": "Top 10 CrowdStrike Alternatives (EDR Solutions) in 2027"
     }
   ]
 }
