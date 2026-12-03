@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:01:06.335-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-  "lastId": "1pejjla000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/uk-announces-ransomware-payment-ban-for-public-sector-orgs.md",
+  "updatedAt": "2026-12-03T09:01:40.323-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+  "lastId": "xctkvy0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft.md",
   "items": [
     {
-      "id": "1pejjla000",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "filePath": "bleepingcomp/pages/2026/12/03/uk-announces-ransomware-payment-ban-for-public-sector-orgs.md",
-      "committedAt": "2026-12-03T07:01:06.335-05:00",
-      "title": "UK announces ransomware payment ban for public sector orgs"
+      "id": "xctkvy0000",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "filePath": "bleepingcomp/pages/2026/12/03/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft.md",
+      "committedAt": "2026-12-03T09:01:40.323-05:00",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft"
     }
   ]
 }
