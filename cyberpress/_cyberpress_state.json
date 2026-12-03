@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T13:00:35.896-06:00",
-  "lastLink": "https://cyberpress.org/2027-soc-budget-planning-where-to-cut-costs-and-where-to-invest/",
-  "lastId": "hflgub0000",
-  "lastFilePath": "cyberpress/pages/2026/12/02/2027-soc-budget-planning-where-to-cut-costs-and-where-to-invest.md",
+  "updatedAt": "2026-12-03T00:00:35.104-06:00",
+  "lastLink": "https://cyberpress.org/best-open-source-edr-solutions/",
+  "lastId": "1l1omym000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/top-10-best-open-source-edr-solutions-in-2027.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1418,6 +1418,13 @@
       "filePath": "cyberpress/pages/2026/12/02/2027-soc-budget-planning-where-to-cut-costs-and-where-to-invest.md",
       "committedAt": "2026-12-02T13:00:35.896-06:00",
       "title": "2027 SOC Budget Planning: Where to Cut Costs and Where to Invest"
+    },
+    {
+      "id": "1l1omym000",
+      "link": "https://cyberpress.org/best-open-source-edr-solutions/",
+      "filePath": "cyberpress/pages/2026/12/03/top-10-best-open-source-edr-solutions-in-2027.md",
+      "committedAt": "2026-12-03T00:00:35.104-06:00",
+      "title": "Top 10 Best Open Source EDR Solutions in 2027"
     }
   ]
 }
