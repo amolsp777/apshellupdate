@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:00:54.866-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-  "lastId": "1n0bp60000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/port-of-rotterdam-authority-discloses-data-breach-after-cyberattack.md",
+  "updatedAt": "2026-12-03T06:01:11.678-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+  "lastId": "usgn6u0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/microsoft-november-windows-updates-break-autodesk-cloud-sync.md",
   "items": [
     {
-      "id": "1n0bp60000",
-      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "filePath": "bleepingcomp/pages/2026/12/03/port-of-rotterdam-authority-discloses-data-breach-after-cyberattack.md",
-      "committedAt": "2026-12-03T05:00:54.866-05:00",
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack"
+      "id": "usgn6u0000",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "filePath": "bleepingcomp/pages/2026/12/03/microsoft-november-windows-updates-break-autodesk-cloud-sync.md",
+      "committedAt": "2026-12-03T06:01:11.678-05:00",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync"
     }
   ]
 }
