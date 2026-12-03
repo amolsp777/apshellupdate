@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:00:41.306-06:00",
-  "lastLink": "https://cyberpress.org/china-linked-proxy-network/",
-  "lastId": "1e0nmqw000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/china-linked-hackers-rebuild-hidden-proxy-network-to-conceal-cyberattacks-resear.md",
+  "updatedAt": "2026-12-03T06:00:44.191-06:00",
+  "lastLink": "https://cyberpress.org/microsoft-ad-rms-trust-flaw/",
+  "lastId": "ozykhw0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/microsoft-ad-rms-trust-flaw-could-let-hackers-forge-user-identities-and-access-c.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1579,6 +1579,13 @@
       "filePath": "cyberpress/pages/2026/12/03/china-linked-hackers-rebuild-hidden-proxy-network-to-conceal-cyberattacks-resear.md",
       "committedAt": "2026-12-03T06:00:41.306-06:00",
       "title": "China-Linked Hackers Rebuild Hidden Proxy Network to Conceal Cyberattacks, Researchers Find"
+    },
+    {
+      "id": "ozykhw0000",
+      "link": "https://cyberpress.org/microsoft-ad-rms-trust-flaw/",
+      "filePath": "cyberpress/pages/2026/12/03/microsoft-ad-rms-trust-flaw-could-let-hackers-forge-user-identities-and-access-c.md",
+      "committedAt": "2026-12-03T06:00:44.191-06:00",
+      "title": "Microsoft AD RMS Trust Flaw Could Let Hackers Forge User Identities and Access Confidential Documents"
     }
   ]
 }
