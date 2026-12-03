@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T11:01:44.795-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-  "lastId": "1k171fi000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/how-attackers-are-adapting-clickfix-into-longer-attack-chains.md",
+  "updatedAt": "2026-12-03T15:01:05.858-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "lastId": "7jl5um0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules.md",
   "items": [
     {
-      "id": "1k171fi000",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "filePath": "bleepingcomp/pages/2026/12/03/how-attackers-are-adapting-clickfix-into-longer-attack-chains.md",
-      "committedAt": "2026-12-03T11:01:44.795-05:00",
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains"
+      "id": "7jl5um0000",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "filePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules.md",
+      "committedAt": "2026-12-03T15:01:05.858-05:00",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules"
     }
   ]
 }
