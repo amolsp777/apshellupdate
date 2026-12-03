@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:00:34.851-06:00",
-  "lastLink": "https://cyberpress.org/wireshark-5-0-0-released/",
-  "lastId": "sln7fs0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/wireshark-500-released-with-process-level-packet-tracking-and-enhanced-network-a.md",
+  "updatedAt": "2026-12-03T05:00:37.639-06:00",
+  "lastLink": "https://cyberpress.org/fake-gta-launchers-steal/",
+  "lastId": "10ohuj0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-turn-fake-gta-vi-launchers-into-password-stealers-that-monitor-antivirus.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1537,6 +1537,13 @@
       "filePath": "cyberpress/pages/2026/12/03/wireshark-500-released-with-process-level-packet-tracking-and-enhanced-network-a.md",
       "committedAt": "2026-12-03T05:00:34.851-06:00",
       "title": "Wireshark 5.0.0 Released With Process-Level Packet Tracking and Enhanced Network Analysis"
+    },
+    {
+      "id": "10ohuj0000",
+      "link": "https://cyberpress.org/fake-gta-launchers-steal/",
+      "filePath": "cyberpress/pages/2026/12/03/hackers-turn-fake-gta-vi-launchers-into-password-stealers-that-monitor-antivirus.md",
+      "committedAt": "2026-12-03T05:00:37.639-06:00",
+      "title": "Hackers Turn Fake GTA VI Launchers Into Password Stealers That Monitor Antivirus Defenses"
     }
   ]
 }
