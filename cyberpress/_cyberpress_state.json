@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T06:00:38.287-06:00",
-  "lastLink": "https://cyberpress.org/exploit-mcp-server-vulnerabilities/",
-  "lastId": "12hj5py000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-could-exploit-mcp-server-vulnerabilities-to-execute-commands-on-develope.md",
+  "updatedAt": "2026-12-03T06:00:41.306-06:00",
+  "lastLink": "https://cyberpress.org/china-linked-proxy-network/",
+  "lastId": "1e0nmqw000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/china-linked-hackers-rebuild-hidden-proxy-network-to-conceal-cyberattacks-resear.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1572,6 +1572,13 @@
       "filePath": "cyberpress/pages/2026/12/03/hackers-could-exploit-mcp-server-vulnerabilities-to-execute-commands-on-develope.md",
       "committedAt": "2026-12-03T06:00:38.287-06:00",
       "title": "Hackers Could Exploit MCP Server Vulnerabilities to Execute Commands on Developers’ Machines"
+    },
+    {
+      "id": "1e0nmqw000",
+      "link": "https://cyberpress.org/china-linked-proxy-network/",
+      "filePath": "cyberpress/pages/2026/12/03/china-linked-hackers-rebuild-hidden-proxy-network-to-conceal-cyberattacks-resear.md",
+      "committedAt": "2026-12-03T06:00:41.306-06:00",
+      "title": "China-Linked Hackers Rebuild Hidden Proxy Network to Conceal Cyberattacks, Researchers Find"
     }
   ]
 }
