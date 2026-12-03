@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T05:00:40.255-06:00",
-  "lastLink": "https://cyberpress.org/blockchain-captchas-steal-passwords/",
-  "lastId": "v8ip2d0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-use-blockchain-powered-fake-captchas-to-steal-windows-and-mac-passwords.md",
+  "updatedAt": "2026-12-03T05:00:43.240-06:00",
+  "lastLink": "https://cyberpress.org/apt29-threatens-cloud-accounts/",
+  "lastId": "18p62g5000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/cyfirma-warns-russian-apt29-hackers-could-hijack-cloud-accounts-through-stolen-l.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1551,6 +1551,13 @@
       "filePath": "cyberpress/pages/2026/12/03/hackers-use-blockchain-powered-fake-captchas-to-steal-windows-and-mac-passwords.md",
       "committedAt": "2026-12-03T05:00:40.255-06:00",
       "title": "Hackers Use Blockchain-Powered Fake CAPTCHAs to Steal Windows and Mac Passwords"
+    },
+    {
+      "id": "18p62g5000",
+      "link": "https://cyberpress.org/apt29-threatens-cloud-accounts/",
+      "filePath": "cyberpress/pages/2026/12/03/cyfirma-warns-russian-apt29-hackers-could-hijack-cloud-accounts-through-stolen-l.md",
+      "committedAt": "2026-12-03T05:00:43.240-06:00",
+      "title": "CYFIRMA Warns Russian APT29 Hackers Could Hijack Cloud Accounts Through Stolen Login Tokens"
     }
   ]
 }
