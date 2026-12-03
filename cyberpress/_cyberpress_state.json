@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:00:35.104-06:00",
-  "lastLink": "https://cyberpress.org/best-open-source-edr-solutions/",
-  "lastId": "1l1omym000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/top-10-best-open-source-edr-solutions-in-2027.md",
+  "updatedAt": "2026-12-03T00:00:38.218-06:00",
+  "lastLink": "https://cyberpress.org/critical-linux-telnetd-flaw/",
+  "lastId": "dar3vj0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/critical-linux-telnetd-flaw-could-let-hackers-gain-root-access-without-authentic.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1425,6 +1425,13 @@
       "filePath": "cyberpress/pages/2026/12/03/top-10-best-open-source-edr-solutions-in-2027.md",
       "committedAt": "2026-12-03T00:00:35.104-06:00",
       "title": "Top 10 Best Open Source EDR Solutions in 2027"
+    },
+    {
+      "id": "dar3vj0000",
+      "link": "https://cyberpress.org/critical-linux-telnetd-flaw/",
+      "filePath": "cyberpress/pages/2026/12/03/critical-linux-telnetd-flaw-could-let-hackers-gain-root-access-without-authentic.md",
+      "committedAt": "2026-12-03T00:00:38.218-06:00",
+      "title": "Critical Linux Telnetd Flaw Could Let Hackers Gain Root Access Without Authentication"
     }
   ]
 }
