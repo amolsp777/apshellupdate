@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:00:38.218-06:00",
-  "lastLink": "https://cyberpress.org/critical-linux-telnetd-flaw/",
-  "lastId": "dar3vj0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/critical-linux-telnetd-flaw-could-let-hackers-gain-root-access-without-authentic.md",
+  "updatedAt": "2026-12-03T00:00:41.066-06:00",
+  "lastLink": "https://cyberpress.org/ai-telegram-malware-strikes/",
+  "lastId": "yvdt1u0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/hackers-use-ai-powered-telegram-malware-to-encrypt-files-and-hijack-windows-pcs.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1432,6 +1432,13 @@
       "filePath": "cyberpress/pages/2026/12/03/critical-linux-telnetd-flaw-could-let-hackers-gain-root-access-without-authentic.md",
       "committedAt": "2026-12-03T00:00:38.218-06:00",
       "title": "Critical Linux Telnetd Flaw Could Let Hackers Gain Root Access Without Authentication"
+    },
+    {
+      "id": "yvdt1u0000",
+      "link": "https://cyberpress.org/ai-telegram-malware-strikes/",
+      "filePath": "cyberpress/pages/2026/12/03/hackers-use-ai-powered-telegram-malware-to-encrypt-files-and-hijack-windows-pcs.md",
+      "committedAt": "2026-12-03T00:00:41.066-06:00",
+      "title": "Hackers Use AI-Powered Telegram Malware to Encrypt Files and Hijack Windows PCs"
     }
   ]
 }
