@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T00:00:51.500-06:00",
-  "lastLink": "https://cyberpress.org/edr-pricing-comparison/",
-  "lastId": "xf60pk0000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/edr-pricing-comparison-top-10-edr-solutions-compared-2027.md",
+  "updatedAt": "2026-12-03T00:00:53.946-06:00",
+  "lastLink": "https://cyberpress.org/openssh-quantum-decryption-ssh-traffic/",
+  "lastId": "1o1jgfr000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/openssh-warns-of-quantum-decryption-risks-as-attackers-could-harvest-encrypted-s.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1467,6 +1467,13 @@
       "filePath": "cyberpress/pages/2026/12/03/edr-pricing-comparison-top-10-edr-solutions-compared-2027.md",
       "committedAt": "2026-12-03T00:00:51.500-06:00",
       "title": "EDR Pricing Comparison: Top 10 EDR Solutions Compared (2027)"
+    },
+    {
+      "id": "1o1jgfr000",
+      "link": "https://cyberpress.org/openssh-quantum-decryption-ssh-traffic/",
+      "filePath": "cyberpress/pages/2026/12/03/openssh-warns-of-quantum-decryption-risks-as-attackers-could-harvest-encrypted-s.md",
+      "committedAt": "2026-12-03T00:00:53.946-06:00",
+      "title": "OpenSSH Warns of Quantum Decryption Risks as Attackers Could Harvest Encrypted SSH Traffic for Future Attacks"
     }
   ]
 }
