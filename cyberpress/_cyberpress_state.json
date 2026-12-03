@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T04:00:34.997-06:00",
-  "lastLink": "https://cyberpress.org/microsoft-warns-windows-11-update/",
-  "lastId": "1rm7bc7000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/microsoft-warns-windows-11-update-could-leave-pcs-stuck-in-boot-loops-or-recover.md",
+  "updatedAt": "2026-12-03T04:00:37.809-06:00",
+  "lastLink": "https://cyberpress.org/critical-watchguard-flaws/",
+  "lastId": "xarpal0000",
+  "lastFilePath": "cyberpress/pages/2026/12/03/critical-watchguard-flaws-could-let-hackers-execute-malicious-code-on-windows-sy.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1523,6 +1523,13 @@
       "filePath": "cyberpress/pages/2026/12/03/microsoft-warns-windows-11-update-could-leave-pcs-stuck-in-boot-loops-or-recover.md",
       "committedAt": "2026-12-03T04:00:34.997-06:00",
       "title": "Microsoft Warns Windows 11 Update Could Leave PCs Stuck in Boot Loops or Recovery Mode"
+    },
+    {
+      "id": "xarpal0000",
+      "link": "https://cyberpress.org/critical-watchguard-flaws/",
+      "filePath": "cyberpress/pages/2026/12/03/critical-watchguard-flaws-could-let-hackers-execute-malicious-code-on-windows-sy.md",
+      "committedAt": "2026-12-03T04:00:37.809-06:00",
+      "title": "Critical WatchGuard Flaws Could Let Hackers Execute Malicious Code on Windows Systems"
     }
   ]
 }
