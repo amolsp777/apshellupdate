@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:01:05.655-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-  "lastId": "1el7j6b000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in.md",
+  "updatedAt": "2026-12-03T18:01:11.301-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "lastId": "bszmtj0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules.md",
   "items": [
     {
-      "id": "1el7j6b000",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "filePath": "bleepingcomp/pages/2026/12/03/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in.md",
-      "committedAt": "2026-12-03T17:01:05.655-05:00",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in"
+      "id": "bszmtj0000",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "filePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules.md",
+      "committedAt": "2026-12-03T18:01:11.301-05:00",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
     }
   ]
 }
