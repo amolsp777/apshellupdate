@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T19:01:28.323-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-  "lastId": "wllc660000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/02/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials.md",
+  "updatedAt": "2026-12-03T03:01:06.115-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+  "lastId": "1un4iej000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs.md",
   "items": [
     {
-      "id": "wllc660000",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "filePath": "bleepingcomp/pages/2026/12/02/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials.md",
-      "committedAt": "2026-12-02T19:01:28.323-05:00",
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials"
+      "id": "1un4iej000",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "filePath": "bleepingcomp/pages/2026/12/03/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs.md",
+      "committedAt": "2026-12-03T03:01:06.115-05:00",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs"
     }
   ]
 }
