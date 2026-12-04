@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:37.218-06:00",
-  "lastLink": "https://cyberpress.org/openvpn-security-flaws/",
-  "lastId": "30t8cy0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/openvpn-security-flaws-could-let-attackers-crash-vpn-servers-and-disrupt-connect.md",
+  "updatedAt": "2026-12-04T00:00:39.733-06:00",
+  "lastLink": "https://cyberpress.org/eu-warns-meta-over-ai-powered-scam-ads/",
+  "lastId": "vsr6on0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/eu-warns-meta-over-ai-powered-scam-ads-impersonating-celebrities-on-facebook-and.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1614,6 +1614,13 @@
       "filePath": "cyberpress/pages/2026/12/04/openvpn-security-flaws-could-let-attackers-crash-vpn-servers-and-disrupt-connect.md",
       "committedAt": "2026-12-04T00:00:37.218-06:00",
       "title": "OpenVPN Security Flaws Could Let Attackers Crash VPN Servers and Disrupt Connections"
+    },
+    {
+      "id": "vsr6on0000",
+      "link": "https://cyberpress.org/eu-warns-meta-over-ai-powered-scam-ads/",
+      "filePath": "cyberpress/pages/2026/12/04/eu-warns-meta-over-ai-powered-scam-ads-impersonating-celebrities-on-facebook-and.md",
+      "committedAt": "2026-12-04T00:00:39.733-06:00",
+      "title": "EU Warns Meta Over AI-Powered Scam Ads Impersonating Celebrities on Facebook and Instagram"
     }
   ]
 }
