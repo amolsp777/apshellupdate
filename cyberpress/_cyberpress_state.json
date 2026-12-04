@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T04:00:37.827-06:00",
-  "lastLink": "https://cyberpress.org/acronis-backup-flaw/",
-  "lastId": "1s97njz000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-exploit-acronis-backup-flaw-to-steal-sensitive-data-from-cpanel-servers.md",
+  "updatedAt": "2026-12-04T05:00:34.646-06:00",
+  "lastLink": "https://cyberpress.org/synology-central-management-system-flaws/",
+  "lastId": "7x08uo0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/synology-central-management-system-flaws-could-let-hackers-access-files-and-disr.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1698,6 +1698,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-exploit-acronis-backup-flaw-to-steal-sensitive-data-from-cpanel-servers.md",
       "committedAt": "2026-12-04T04:00:37.827-06:00",
       "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers"
+    },
+    {
+      "id": "7x08uo0000",
+      "link": "https://cyberpress.org/synology-central-management-system-flaws/",
+      "filePath": "cyberpress/pages/2026/12/04/synology-central-management-system-flaws-could-let-hackers-access-files-and-disr.md",
+      "committedAt": "2026-12-04T05:00:34.646-06:00",
+      "title": "Synology Central Management System Flaws Could Let Hackers Access Files and Disrupt NAS Servers"
     }
   ]
 }
