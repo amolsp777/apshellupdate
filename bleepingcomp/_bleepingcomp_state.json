@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:01:49.599-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-  "lastId": "yrihhb0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/04/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads.md",
+  "updatedAt": "2026-12-04T09:01:17.052-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+  "lastId": "n6oj830000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/04/openemr-healthcare-software-bugs-exploited-for-credential-theft.md",
   "items": [
     {
-      "id": "yrihhb0000",
-      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "filePath": "bleepingcomp/pages/2026/12/04/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads.md",
-      "committedAt": "2026-12-04T07:01:49.599-05:00",
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads"
+      "id": "n6oj830000",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "filePath": "bleepingcomp/pages/2026/12/04/openemr-healthcare-software-bugs-exploited-for-credential-theft.md",
+      "committedAt": "2026-12-04T09:01:17.052-05:00",
+      "title": "OpenEMR healthcare software bugs exploited for credential theft"
     }
   ]
 }
