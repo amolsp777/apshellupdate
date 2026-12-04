@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:00:54.746-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-  "lastId": "jle8uq0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/04/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.md",
+  "updatedAt": "2026-12-04T04:00:54.783-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+  "lastId": "19lieur000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/04/woolworths-discloses-data-breach-affecting-14-million-australians.md",
   "items": [
     {
-      "id": "jle8uq0000",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "filePath": "bleepingcomp/pages/2026/12/04/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.md",
-      "committedAt": "2026-12-04T03:00:54.746-05:00",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild"
+      "id": "19lieur000",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "filePath": "bleepingcomp/pages/2026/12/04/woolworths-discloses-data-breach-affecting-14-million-australians.md",
+      "committedAt": "2026-12-04T04:00:54.783-05:00",
+      "title": "Woolworths discloses data breach affecting 14 million Australians"
     }
   ]
 }
