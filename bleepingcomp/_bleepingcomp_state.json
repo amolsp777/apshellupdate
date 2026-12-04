@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T11:01:44.768-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-  "lastId": "7233l50000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/04/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers.md",
+  "updatedAt": "2026-12-04T14:01:44.903-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+  "lastId": "xtj10e0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/04/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings.md",
   "items": [
     {
-      "id": "7233l50000",
-      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "filePath": "bleepingcomp/pages/2026/12/04/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers.md",
-      "committedAt": "2026-12-04T11:01:44.768-05:00",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers"
+      "id": "xtj10e0000",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "filePath": "bleepingcomp/pages/2026/12/04/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings.md",
+      "committedAt": "2026-12-04T14:01:44.903-05:00",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings"
     }
   ]
 }
