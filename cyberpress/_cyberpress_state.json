@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:39.733-06:00",
-  "lastLink": "https://cyberpress.org/eu-warns-meta-over-ai-powered-scam-ads/",
-  "lastId": "vsr6on0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/eu-warns-meta-over-ai-powered-scam-ads-impersonating-celebrities-on-facebook-and.md",
+  "updatedAt": "2026-12-04T00:00:42.513-06:00",
+  "lastLink": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/",
+  "lastId": "o8b8080000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/microsoft-365-copilot-flaws-allow-zero-click-data-theft-through-emails-onedrive-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1621,6 +1621,13 @@
       "filePath": "cyberpress/pages/2026/12/04/eu-warns-meta-over-ai-powered-scam-ads-impersonating-celebrities-on-facebook-and.md",
       "committedAt": "2026-12-04T00:00:39.733-06:00",
       "title": "EU Warns Meta Over AI-Powered Scam Ads Impersonating Celebrities on Facebook and Instagram"
+    },
+    {
+      "id": "o8b8080000",
+      "link": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/",
+      "filePath": "cyberpress/pages/2026/12/04/microsoft-365-copilot-flaws-allow-zero-click-data-theft-through-emails-onedrive-.md",
+      "committedAt": "2026-12-04T00:00:42.513-06:00",
+      "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint"
     }
   ]
 }
