@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:00:38.485-06:00",
-  "lastLink": "https://cyberpress.org/canon-scanner-masks-malware/",
-  "lastId": "1y6bhoe000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
+  "updatedAt": "2026-12-04T06:00:40.970-06:00",
+  "lastLink": "https://cyberpress.org/google-chrome-adds-https-first-protection/",
+  "lastId": "5o76tn0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/google-chrome-adds-https-first-protection-to-block-hackers-from-exploiting-insec.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1719,6 +1719,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-hide-malware-behind-signed-canon-scanner-to-hijack-windows-processes.md",
       "committedAt": "2026-12-04T06:00:38.485-06:00",
       "title": "Hackers Hide Malware Behind Signed Canon Scanner to Hijack Windows Processes"
+    },
+    {
+      "id": "5o76tn0000",
+      "link": "https://cyberpress.org/google-chrome-adds-https-first-protection/",
+      "filePath": "cyberpress/pages/2026/12/04/google-chrome-adds-https-first-protection-to-block-hackers-from-exploiting-insec.md",
+      "committedAt": "2026-12-04T06:00:40.970-06:00",
+      "title": "Google Chrome Adds HTTPS-First Protection to Block Hackers From Exploiting Insecure HTTP Connections"
     }
   ]
 }
