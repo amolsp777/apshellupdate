@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T04:00:34.878-06:00",
-  "lastLink": "https://cyberpress.org/woolworths-confirms-data-breach/",
-  "lastId": "o0gwrs0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/woolworths-confirms-data-breach-exposing-personal-information-in-14-million-cust.md",
+  "updatedAt": "2026-12-04T04:00:37.827-06:00",
+  "lastLink": "https://cyberpress.org/acronis-backup-flaw/",
+  "lastId": "1s97njz000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-exploit-acronis-backup-flaw-to-steal-sensitive-data-from-cpanel-servers.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1691,6 +1691,13 @@
       "filePath": "cyberpress/pages/2026/12/04/woolworths-confirms-data-breach-exposing-personal-information-in-14-million-cust.md",
       "committedAt": "2026-12-04T04:00:34.878-06:00",
       "title": "Woolworths Confirms Data Breach Exposing Personal Information in 14 Million Customer Records"
+    },
+    {
+      "id": "1s97njz000",
+      "link": "https://cyberpress.org/acronis-backup-flaw/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-exploit-acronis-backup-flaw-to-steal-sensitive-data-from-cpanel-servers.md",
+      "committedAt": "2026-12-04T04:00:37.827-06:00",
+      "title": "Hackers Exploit Acronis Backup Flaw to Steal Sensitive Data From cPanel Servers"
     }
   ]
 }
