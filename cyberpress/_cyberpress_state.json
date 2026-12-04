@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:00:42.771-06:00",
-  "lastLink": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/",
-  "lastId": "1idl1pe000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-use-ai-to-target-650000-servers-and-extract-sensitive-government-files.md",
+  "updatedAt": "2026-12-04T03:00:34.656-06:00",
+  "lastLink": "https://cyberpress.org/critical-codesys-flaw/",
+  "lastId": "olxzoq0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-could-exploit-critical-codesys-flaw-to-execute-commands-on-industrial-co.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1663,6 +1663,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-use-ai-to-target-650000-servers-and-extract-sensitive-government-files.md",
       "committedAt": "2026-12-04T01:00:42.771-06:00",
       "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files"
+    },
+    {
+      "id": "olxzoq0000",
+      "link": "https://cyberpress.org/critical-codesys-flaw/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-could-exploit-critical-codesys-flaw-to-execute-commands-on-industrial-co.md",
+      "committedAt": "2026-12-04T03:00:34.656-06:00",
+      "title": "Hackers Could Exploit Critical CODESYS Flaw to Execute Commands on Industrial Controllers"
     }
   ]
 }
