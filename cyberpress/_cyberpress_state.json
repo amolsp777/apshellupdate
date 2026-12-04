@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:42.513-06:00",
-  "lastLink": "https://cyberpress.org/microsoft-365-copilot-flaws-allow-zero-click/",
-  "lastId": "o8b8080000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/microsoft-365-copilot-flaws-allow-zero-click-data-theft-through-emails-onedrive-.md",
+  "updatedAt": "2026-12-04T00:00:44.978-06:00",
+  "lastLink": "https://cyberpress.org/fake-game-installer-spies/",
+  "lastId": "u3tgoq0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/fake-game-installer-could-let-hackers-steal-your-passwords-and-spy-through-your-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1628,6 +1628,13 @@
       "filePath": "cyberpress/pages/2026/12/04/microsoft-365-copilot-flaws-allow-zero-click-data-theft-through-emails-onedrive-.md",
       "committedAt": "2026-12-04T00:00:42.513-06:00",
       "title": "Microsoft 365 Copilot Flaws Allow Zero-Click Data Theft Through Emails, OneDrive and SharePoint"
+    },
+    {
+      "id": "u3tgoq0000",
+      "link": "https://cyberpress.org/fake-game-installer-spies/",
+      "filePath": "cyberpress/pages/2026/12/04/fake-game-installer-could-let-hackers-steal-your-passwords-and-spy-through-your-.md",
+      "committedAt": "2026-12-04T00:00:44.978-06:00",
+      "title": "Fake Game Installer Could Let Hackers Steal Your Passwords and Spy Through Your Webcam"
     }
   ]
 }
