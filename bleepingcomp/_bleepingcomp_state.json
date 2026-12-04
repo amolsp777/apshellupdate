@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T20:01:55.940-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-  "lastId": "1vw0c9f000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/american-bar-association-battles-ai-powered-cyberattack.md",
+  "updatedAt": "2026-12-03T21:00:54.825-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "lastId": "16jrtqr000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/04/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack.md",
   "items": [
     {
-      "id": "1vw0c9f000",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "filePath": "bleepingcomp/pages/2026/12/03/american-bar-association-battles-ai-powered-cyberattack.md",
-      "committedAt": "2026-12-03T20:01:55.940-05:00",
-      "title": "American Bar Association battles AI-powered cyberattack"
+      "id": "16jrtqr000",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "filePath": "bleepingcomp/pages/2026/12/04/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack.md",
+      "committedAt": "2026-12-03T21:00:54.825-05:00",
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
     }
   ]
 }
