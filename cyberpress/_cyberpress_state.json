@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:00:34.911-06:00",
-  "lastLink": "https://cyberpress.org/patchwork-spreads-badnews-malware/",
-  "lastId": "o3tbf90000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/patchwork-hackers-abuse-trusted-emails-to-take-control-of-computers-through-badn.md",
+  "updatedAt": "2026-12-04T01:00:37.883-06:00",
+  "lastLink": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
+  "lastId": "1c6cza9000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1642,6 +1642,13 @@
       "filePath": "cyberpress/pages/2026/12/04/patchwork-hackers-abuse-trusted-emails-to-take-control-of-computers-through-badn.md",
       "committedAt": "2026-12-04T01:00:34.911-06:00",
       "title": "Patchwork Hackers Abuse Trusted Emails to Take Control of Computers Through BADNEWS Malware"
+    },
+    {
+      "id": "1c6cza9000",
+      "link": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
+      "filePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
+      "committedAt": "2026-12-04T01:00:37.883-06:00",
+      "title": "AWS Warns AI System Exploit Attempts Surge 800% as Hackers Target Cloud Credentials"
     }
   ]
 }
