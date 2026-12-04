@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:00:34.787-06:00",
-  "lastLink": "https://cyberpress.org/critical-magento-openmage-flaw/",
-  "lastId": "bteh620000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
+  "updatedAt": "2026-12-04T07:00:37.319-06:00",
+  "lastLink": "https://cyberpress.org/doordash-confirms-security-incident/",
+  "lastId": "1an6fnp000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1740,6 +1740,13 @@
       "filePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
       "committedAt": "2026-12-04T07:00:34.787-06:00",
       "title": "Critical Magento OpenMage Flaw Could Let Hackers Execute Malicious Code on E-Commerce Servers"
+    },
+    {
+      "id": "1an6fnp000",
+      "link": "https://cyberpress.org/doordash-confirms-security-incident/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
+      "committedAt": "2026-12-04T07:00:37.319-06:00",
+      "title": "Hackers Breach DoorDash Systems, Exposing Personal Information of Delivery Drivers"
     }
   ]
 }
