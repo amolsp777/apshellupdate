@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:00:37.319-06:00",
-  "lastLink": "https://cyberpress.org/doordash-confirms-security-incident/",
-  "lastId": "1an6fnp000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
+  "updatedAt": "2026-12-04T07:00:39.863-06:00",
+  "lastLink": "https://cyberpress.org/lets-encrypt-quantum-resistant-tls-certificates/",
+  "lastId": "i7whea0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/lets-encrypt-speeds-up-quantum-resistant-tls-certificates-with-ml-dsa-cryptograp.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1747,6 +1747,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-breach-doordash-systems-exposing-personal-information-of-delivery-driver.md",
       "committedAt": "2026-12-04T07:00:37.319-06:00",
       "title": "Hackers Breach DoorDash Systems, Exposing Personal Information of Delivery Drivers"
+    },
+    {
+      "id": "i7whea0000",
+      "link": "https://cyberpress.org/lets-encrypt-quantum-resistant-tls-certificates/",
+      "filePath": "cyberpress/pages/2026/12/04/lets-encrypt-speeds-up-quantum-resistant-tls-certificates-with-ml-dsa-cryptograp.md",
+      "committedAt": "2026-12-04T07:00:39.863-06:00",
+      "title": "Let’s Encrypt Speeds Up Quantum-Resistant TLS Certificates With ML-DSA Cryptography"
     }
   ]
 }
