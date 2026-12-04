@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:00:43.558-06:00",
-  "lastLink": "https://cyberpress.org/cjdoor-backdoor-targets-linux/",
-  "lastId": "q3fz700000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/china-linked-hacking-infrastructure-exposes-cjdoor-backdoor-that-can-remotely-co.md",
+  "updatedAt": "2026-12-04T07:00:34.787-06:00",
+  "lastLink": "https://cyberpress.org/critical-magento-openmage-flaw/",
+  "lastId": "bteh620000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1733,6 +1733,13 @@
       "filePath": "cyberpress/pages/2026/12/04/china-linked-hacking-infrastructure-exposes-cjdoor-backdoor-that-can-remotely-co.md",
       "committedAt": "2026-12-04T06:00:43.558-06:00",
       "title": "China-Linked Hacking Infrastructure Exposes CJDoor Backdoor That Can Remotely Control Linux Devices"
+    },
+    {
+      "id": "bteh620000",
+      "link": "https://cyberpress.org/critical-magento-openmage-flaw/",
+      "filePath": "cyberpress/pages/2026/12/04/critical-magento-openmage-flaw-could-let-hackers-execute-malicious-code-on-e-com.md",
+      "committedAt": "2026-12-04T07:00:34.787-06:00",
+      "title": "Critical Magento OpenMage Flaw Could Let Hackers Execute Malicious Code on E-Commerce Servers"
     }
   ]
 }
