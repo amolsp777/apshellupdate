@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:00:37.883-06:00",
-  "lastLink": "https://cyberpress.org/ai-exploit-attempts-skyrocket/",
-  "lastId": "1c6cza9000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
+  "updatedAt": "2026-12-04T01:00:40.178-06:00",
+  "lastLink": "https://cyberpress.org/fake-extension-hijacks-pcs/",
+  "lastId": "a2ghn30000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-use-fake-google-translate-extension-to-steal-passwords-and-hijack-window.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1649,6 +1649,13 @@
       "filePath": "cyberpress/pages/2026/12/04/aws-warns-ai-system-exploit-attempts-surge-800-as-hackers-target-cloud-credentia.md",
       "committedAt": "2026-12-04T01:00:37.883-06:00",
       "title": "AWS Warns AI System Exploit Attempts Surge 800% as Hackers Target Cloud Credentials"
+    },
+    {
+      "id": "a2ghn30000",
+      "link": "https://cyberpress.org/fake-extension-hijacks-pcs/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-use-fake-google-translate-extension-to-steal-passwords-and-hijack-window.md",
+      "committedAt": "2026-12-04T01:00:40.178-06:00",
+      "title": "Hackers Use Fake Google Translate Extension to Steal Passwords and Hijack Windows PCs"
     }
   ]
 }
