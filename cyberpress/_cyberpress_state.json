@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T01:00:40.178-06:00",
-  "lastLink": "https://cyberpress.org/fake-extension-hijacks-pcs/",
-  "lastId": "a2ghn30000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-use-fake-google-translate-extension-to-steal-passwords-and-hijack-window.md",
+  "updatedAt": "2026-12-04T01:00:42.771-06:00",
+  "lastLink": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/",
+  "lastId": "1idl1pe000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-use-ai-to-target-650000-servers-and-extract-sensitive-government-files.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1656,6 +1656,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-use-fake-google-translate-extension-to-steal-passwords-and-hijack-window.md",
       "committedAt": "2026-12-04T01:00:40.178-06:00",
       "title": "Hackers Use Fake Google Translate Extension to Steal Passwords and Hijack Windows PCs"
+    },
+    {
+      "id": "1idl1pe000",
+      "link": "https://cyberpress.org/ai-assisted-hackers-steal-government-files/",
+      "filePath": "cyberpress/pages/2026/12/04/hackers-use-ai-to-target-650000-servers-and-extract-sensitive-government-files.md",
+      "committedAt": "2026-12-04T01:00:42.771-06:00",
+      "title": "Hackers Use AI to Target 650,000 Servers and Extract Sensitive Government Files"
     }
   ]
 }
