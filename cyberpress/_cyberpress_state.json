@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:44.978-06:00",
-  "lastLink": "https://cyberpress.org/fake-game-installer-spies/",
-  "lastId": "u3tgoq0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/fake-game-installer-could-let-hackers-steal-your-passwords-and-spy-through-your-.md",
+  "updatedAt": "2026-12-04T01:00:34.911-06:00",
+  "lastLink": "https://cyberpress.org/patchwork-spreads-badnews-malware/",
+  "lastId": "o3tbf90000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/patchwork-hackers-abuse-trusted-emails-to-take-control-of-computers-through-badn.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1635,6 +1635,13 @@
       "filePath": "cyberpress/pages/2026/12/04/fake-game-installer-could-let-hackers-steal-your-passwords-and-spy-through-your-.md",
       "committedAt": "2026-12-04T00:00:44.978-06:00",
       "title": "Fake Game Installer Could Let Hackers Steal Your Passwords and Spy Through Your Webcam"
+    },
+    {
+      "id": "o3tbf90000",
+      "link": "https://cyberpress.org/patchwork-spreads-badnews-malware/",
+      "filePath": "cyberpress/pages/2026/12/04/patchwork-hackers-abuse-trusted-emails-to-take-control-of-computers-through-badn.md",
+      "committedAt": "2026-12-04T01:00:34.911-06:00",
+      "title": "Patchwork Hackers Abuse Trusted Emails to Take Control of Computers Through BADNEWS Malware"
     }
   ]
 }
