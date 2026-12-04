@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:00:34.748-06:00",
-  "lastLink": "https://cyberpress.org/critical-linux-kernel-flaw/",
-  "lastId": "jgy3930000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/critical-linux-kernel-flaw-lets-hackers-bypass-firewall-rules-and-access-restric.md",
+  "updatedAt": "2026-12-04T00:00:37.218-06:00",
+  "lastLink": "https://cyberpress.org/openvpn-security-flaws/",
+  "lastId": "30t8cy0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/openvpn-security-flaws-could-let-attackers-crash-vpn-servers-and-disrupt-connect.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1607,6 +1607,13 @@
       "filePath": "cyberpress/pages/2026/12/04/critical-linux-kernel-flaw-lets-hackers-bypass-firewall-rules-and-access-restric.md",
       "committedAt": "2026-12-04T00:00:34.748-06:00",
       "title": "Critical Linux Kernel Flaw Lets Hackers Bypass Firewall Rules and Access Restricted Services"
+    },
+    {
+      "id": "30t8cy0000",
+      "link": "https://cyberpress.org/openvpn-security-flaws/",
+      "filePath": "cyberpress/pages/2026/12/04/openvpn-security-flaws-could-let-attackers-crash-vpn-servers-and-disrupt-connect.md",
+      "committedAt": "2026-12-04T00:00:37.218-06:00",
+      "title": "OpenVPN Security Flaws Could Let Attackers Crash VPN Servers and Disrupt Connections"
     }
   ]
 }
