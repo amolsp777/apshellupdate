@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T03:00:39.976-06:00",
-  "lastLink": "https://cyberpress.org/exploit-teamviewer-flaws/",
-  "lastId": "1rjbzwq000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/hackers-could-exploit-teamviewer-flaws-to-execute-code-and-gain-system-privilege.md",
+  "updatedAt": "2026-12-04T04:00:34.878-06:00",
+  "lastLink": "https://cyberpress.org/woolworths-confirms-data-breach/",
+  "lastId": "o0gwrs0000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/woolworths-confirms-data-breach-exposing-personal-information-in-14-million-cust.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1684,6 +1684,13 @@
       "filePath": "cyberpress/pages/2026/12/04/hackers-could-exploit-teamviewer-flaws-to-execute-code-and-gain-system-privilege.md",
       "committedAt": "2026-12-04T03:00:39.976-06:00",
       "title": "Hackers Could Exploit TeamViewer Flaws to Execute Code and Gain SYSTEM Privileges"
+    },
+    {
+      "id": "o0gwrs0000",
+      "link": "https://cyberpress.org/woolworths-confirms-data-breach/",
+      "filePath": "cyberpress/pages/2026/12/04/woolworths-confirms-data-breach-exposing-personal-information-in-14-million-cust.md",
+      "committedAt": "2026-12-04T04:00:34.878-06:00",
+      "title": "Woolworths Confirms Data Breach Exposing Personal Information in 14 Million Customer Records"
     }
   ]
 }
