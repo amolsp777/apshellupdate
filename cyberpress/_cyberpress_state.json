@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:00:37.713-06:00",
-  "lastLink": "https://cyberpress.org/nsa-cisa-faster-encryption-upgrades/",
-  "lastId": "6q8ze10000",
-  "lastFilePath": "cyberpress/pages/2026/12/03/nsa-cisa-and-tech-giants-urge-faster-encryption-upgrades-as-advanced-ai-exposes-.md",
+  "updatedAt": "2026-12-04T00:00:34.748-06:00",
+  "lastLink": "https://cyberpress.org/critical-linux-kernel-flaw/",
+  "lastId": "jgy3930000",
+  "lastFilePath": "cyberpress/pages/2026/12/04/critical-linux-kernel-flaw-lets-hackers-bypass-firewall-rules-and-access-restric.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1600,6 +1600,13 @@
       "filePath": "cyberpress/pages/2026/12/03/nsa-cisa-and-tech-giants-urge-faster-encryption-upgrades-as-advanced-ai-exposes-.md",
       "committedAt": "2026-12-03T07:00:37.713-06:00",
       "title": "NSA, CISA and Tech Giants Urge Faster Encryption Upgrades as Advanced AI Exposes Cryptographic Weaknesses"
+    },
+    {
+      "id": "jgy3930000",
+      "link": "https://cyberpress.org/critical-linux-kernel-flaw/",
+      "filePath": "cyberpress/pages/2026/12/04/critical-linux-kernel-flaw-lets-hackers-bypass-firewall-rules-and-access-restric.md",
+      "committedAt": "2026-12-04T00:00:34.748-06:00",
+      "title": "Critical Linux Kernel Flaw Lets Hackers Bypass Firewall Rules and Access Restricted Services"
     }
   ]
 }
