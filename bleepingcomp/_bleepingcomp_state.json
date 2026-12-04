@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T18:01:11.301-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-  "lastId": "bszmtj0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules.md",
+  "updatedAt": "2026-12-03T19:01:49.749-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+  "lastId": "1lic8qm000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/03/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts.md",
   "items": [
     {
-      "id": "bszmtj0000",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "filePath": "bleepingcomp/pages/2026/12/03/critical-21-year-old-linux-flaw-lets-hackers-bypass-ipv6-firewall-rules.md",
-      "committedAt": "2026-12-03T18:01:11.301-05:00",
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules"
+      "id": "1lic8qm000",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "filePath": "bleepingcomp/pages/2026/12/03/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts.md",
+      "committedAt": "2026-12-03T19:01:49.749-05:00",
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts"
     }
   ]
 }
