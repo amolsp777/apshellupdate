@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:00:54.825-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-  "lastId": "16jrtqr000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/04/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack.md",
+  "updatedAt": "2026-12-04T03:00:54.746-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "lastId": "jle8uq0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/04/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.md",
   "items": [
     {
-      "id": "16jrtqr000",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "filePath": "bleepingcomp/pages/2026/12/04/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack.md",
-      "committedAt": "2026-12-03T21:00:54.825-05:00",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack"
+      "id": "jle8uq0000",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "filePath": "bleepingcomp/pages/2026/12/04/hackers-exploit-new-acronis-backup-vulnerability-in-the-wild.md",
+      "committedAt": "2026-12-04T03:00:54.746-05:00",
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild"
     }
   ]
 }
