@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T00:00:39.480-06:00",
-  "lastLink": "https://cyberpress.org/aws-credential-daemon-protects-developer-aws-keys/",
-  "lastId": "1uxumd6000",
-  "lastFilePath": "cyberpress/pages/2026/12/05/aws-credential-daemon-protects-developer-aws-keys-from-prompt-injection-and-cred.md",
+  "updatedAt": "2026-12-05T00:00:41.994-06:00",
+  "lastLink": "https://cyberpress.org/microsoft-warns-website-owners/",
+  "lastId": "1sijdi7000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/microsoft-warns-website-owners-to-replace-ecdsa-p-256-certificates-before-march-.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1775,6 +1775,13 @@
       "filePath": "cyberpress/pages/2026/12/05/aws-credential-daemon-protects-developer-aws-keys-from-prompt-injection-and-cred.md",
       "committedAt": "2026-12-05T00:00:39.480-06:00",
       "title": "AWS Credential Daemon Protects Developer AWS Keys From Prompt Injection and Credential Theft"
+    },
+    {
+      "id": "1sijdi7000",
+      "link": "https://cyberpress.org/microsoft-warns-website-owners/",
+      "filePath": "cyberpress/pages/2026/12/05/microsoft-warns-website-owners-to-replace-ecdsa-p-256-certificates-before-march-.md",
+      "committedAt": "2026-12-05T00:00:41.994-06:00",
+      "title": "Microsoft Warns Website Owners to Replace ECDSA P-256 Certificates Before March 2027"
     }
   ]
 }
