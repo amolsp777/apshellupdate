@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T11:01:21.965-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-  "lastId": "1g1jvz1000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/05/glinet-admits-using-reverse-shells-on-routers-during-breach-response.md",
+  "updatedAt": "2026-12-05T15:01:46.919-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+  "lastId": "i0veky0000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/05/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet.md",
   "items": [
     {
-      "id": "1g1jvz1000",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "filePath": "bleepingcomp/pages/2026/12/05/glinet-admits-using-reverse-shells-on-routers-during-breach-response.md",
-      "committedAt": "2026-12-05T11:01:21.965-05:00",
-      "title": "GL.iNet admits using reverse shells on routers during breach response"
+      "id": "i0veky0000",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "filePath": "bleepingcomp/pages/2026/12/05/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet.md",
+      "committedAt": "2026-12-05T15:01:46.919-05:00",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
     }
   ]
 }
