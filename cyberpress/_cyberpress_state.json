@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:00:39.863-06:00",
-  "lastLink": "https://cyberpress.org/lets-encrypt-quantum-resistant-tls-certificates/",
-  "lastId": "i7whea0000",
-  "lastFilePath": "cyberpress/pages/2026/12/04/lets-encrypt-speeds-up-quantum-resistant-tls-certificates-with-ml-dsa-cryptograp.md",
+  "updatedAt": "2026-12-05T00:00:34.848-06:00",
+  "lastLink": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
+  "lastId": "167w5br000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1754,6 +1754,13 @@
       "filePath": "cyberpress/pages/2026/12/04/lets-encrypt-speeds-up-quantum-resistant-tls-certificates-with-ml-dsa-cryptograp.md",
       "committedAt": "2026-12-04T07:00:39.863-06:00",
       "title": "Let’s Encrypt Speeds Up Quantum-Resistant TLS Certificates With ML-DSA Cryptography"
+    },
+    {
+      "id": "167w5br000",
+      "link": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
+      "filePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
+      "committedAt": "2026-12-05T00:00:34.848-06:00",
+      "title": "Hackers Exploit GeoVision Camera Software to Disable Microsoft Defender and Install Crypto Miners"
     }
   ]
 }
