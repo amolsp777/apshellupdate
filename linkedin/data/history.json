@@ -41,5 +41,45 @@
     "urls": [
       "https://blog.cr.yp.to/20220805-nsa.html"
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "slug": "ai-driven-scam-economy-persuasion",
+    "urls": [
+      "https://journals.sagepub.com/doi/10.1177/10949968261487442"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+    "slug": "ai-cyberattack-on-the-government-of",
+    "urls": [
+      "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+    "slug": "congress-could-put-encrypted-messaging",
+    "urls": [
+      "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Website where an animated cat generates your password",
+    "slug": "website-where-an-animated-cat-generates",
+    "urls": [
+      "https://www.catpassword.com"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "slug": "google-sent-me-to-collections-gcp-s-20",
+    "urls": [
+      "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
+    ]
   }
 ]
