@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T10:01:44.454-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-  "lastId": "19rsb0k000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/05/ctm360-fake-google-play-and-app-store-pages-push-casino-scams.md",
+  "updatedAt": "2026-12-05T11:01:21.965-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+  "lastId": "1g1jvz1000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/05/glinet-admits-using-reverse-shells-on-routers-during-breach-response.md",
   "items": [
     {
-      "id": "19rsb0k000",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "filePath": "bleepingcomp/pages/2026/12/05/ctm360-fake-google-play-and-app-store-pages-push-casino-scams.md",
-      "committedAt": "2026-12-05T10:01:44.454-05:00",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams"
+      "id": "1g1jvz1000",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "filePath": "bleepingcomp/pages/2026/12/05/glinet-admits-using-reverse-shells-on-routers-during-breach-response.md",
+      "committedAt": "2026-12-05T11:01:21.965-05:00",
+      "title": "GL.iNet admits using reverse shells on routers during breach response"
     }
   ]
 }
