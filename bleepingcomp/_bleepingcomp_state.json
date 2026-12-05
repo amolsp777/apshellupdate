@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:01:46.919-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-  "lastId": "i0veky0000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/05/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet.md",
+  "updatedAt": "2026-12-05T16:01:23.640-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+  "lastId": "1042xy6000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/05/mixpanel-discloses-new-security-breach-impacting-customers.md",
   "items": [
     {
-      "id": "i0veky0000",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "filePath": "bleepingcomp/pages/2026/12/05/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet.md",
-      "committedAt": "2026-12-05T15:01:46.919-05:00",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet"
+      "id": "1042xy6000",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "filePath": "bleepingcomp/pages/2026/12/05/mixpanel-discloses-new-security-breach-impacting-customers.md",
+      "committedAt": "2026-12-05T16:01:23.640-05:00",
+      "title": "Mixpanel discloses new security breach impacting customers"
     }
   ]
 }
