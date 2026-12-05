@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T00:00:34.848-06:00",
-  "lastLink": "https://cyberpress.org/hackers-exploit-geovision-camera-software/",
-  "lastId": "167w5br000",
-  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
+  "updatedAt": "2026-12-05T00:00:37.231-06:00",
+  "lastLink": "https://cyberpress.org/infostealers-fake-roblox-browser-extensions/",
+  "lastId": "1do4pe8000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-hide-infostealers-in-fake-roblox-browser-extensions-promoted-through-you.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1761,6 +1761,13 @@
       "filePath": "cyberpress/pages/2026/12/05/hackers-exploit-geovision-camera-software-to-disable-microsoft-defender-and-inst.md",
       "committedAt": "2026-12-05T00:00:34.848-06:00",
       "title": "Hackers Exploit GeoVision Camera Software to Disable Microsoft Defender and Install Crypto Miners"
+    },
+    {
+      "id": "1do4pe8000",
+      "link": "https://cyberpress.org/infostealers-fake-roblox-browser-extensions/",
+      "filePath": "cyberpress/pages/2026/12/05/hackers-hide-infostealers-in-fake-roblox-browser-extensions-promoted-through-you.md",
+      "committedAt": "2026-12-05T00:00:37.231-06:00",
+      "title": "Hackers Hide Infostealers in Fake Roblox Browser Extensions Promoted Through YouTube Videos"
     }
   ]
 }
