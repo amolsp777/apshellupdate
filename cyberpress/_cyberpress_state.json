@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T00:00:37.231-06:00",
-  "lastLink": "https://cyberpress.org/infostealers-fake-roblox-browser-extensions/",
-  "lastId": "1do4pe8000",
-  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-hide-infostealers-in-fake-roblox-browser-extensions-promoted-through-you.md",
+  "updatedAt": "2026-12-05T00:00:39.480-06:00",
+  "lastLink": "https://cyberpress.org/aws-credential-daemon-protects-developer-aws-keys/",
+  "lastId": "1uxumd6000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/aws-credential-daemon-protects-developer-aws-keys-from-prompt-injection-and-cred.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1768,6 +1768,13 @@
       "filePath": "cyberpress/pages/2026/12/05/hackers-hide-infostealers-in-fake-roblox-browser-extensions-promoted-through-you.md",
       "committedAt": "2026-12-05T00:00:37.231-06:00",
       "title": "Hackers Hide Infostealers in Fake Roblox Browser Extensions Promoted Through YouTube Videos"
+    },
+    {
+      "id": "1uxumd6000",
+      "link": "https://cyberpress.org/aws-credential-daemon-protects-developer-aws-keys/",
+      "filePath": "cyberpress/pages/2026/12/05/aws-credential-daemon-protects-developer-aws-keys-from-prompt-injection-and-cred.md",
+      "committedAt": "2026-12-05T00:00:39.480-06:00",
+      "title": "AWS Credential Daemon Protects Developer AWS Keys From Prompt Injection and Credential Theft"
     }
   ]
 }
