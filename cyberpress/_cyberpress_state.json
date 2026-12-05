@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T00:00:41.994-06:00",
-  "lastLink": "https://cyberpress.org/microsoft-warns-website-owners/",
-  "lastId": "1sijdi7000",
-  "lastFilePath": "cyberpress/pages/2026/12/05/microsoft-warns-website-owners-to-replace-ecdsa-p-256-certificates-before-march-.md",
+  "updatedAt": "2026-12-05T01:00:34.803-06:00",
+  "lastLink": "https://cyberpress.org/hackers-deploy-new-phantomnet-backdoor/",
+  "lastId": "1d2xk62000",
+  "lastFilePath": "cyberpress/pages/2026/12/05/hackers-deploy-new-phantomnet-backdoor-to-spy-on-russian-government-and-research.md",
   "items": [
     {
       "id": "rv10880000",
@@ -1782,6 +1782,13 @@
       "filePath": "cyberpress/pages/2026/12/05/microsoft-warns-website-owners-to-replace-ecdsa-p-256-certificates-before-march-.md",
       "committedAt": "2026-12-05T00:00:41.994-06:00",
       "title": "Microsoft Warns Website Owners to Replace ECDSA P-256 Certificates Before March 2027"
+    },
+    {
+      "id": "1d2xk62000",
+      "link": "https://cyberpress.org/hackers-deploy-new-phantomnet-backdoor/",
+      "filePath": "cyberpress/pages/2026/12/05/hackers-deploy-new-phantomnet-backdoor-to-spy-on-russian-government-and-research.md",
+      "committedAt": "2026-12-05T01:00:34.803-06:00",
+      "title": "Hackers Deploy New PhantomNet Backdoor to Spy on Russian Government and Research Organizations"
     }
   ]
 }
