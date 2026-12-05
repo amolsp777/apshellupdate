@@ -1,0 +1,45 @@
+[
+  {
+    "date": "2026-12-05",
+    "title": "CVE-2026-139934: Microsoft Azure API Management (APIM) – Microsoft Azure API Management Incorrect Authorization Vulnerability (added to CISA KEV)",
+    "slug": "cve-2026-139934-microsoft-azure-api",
+    "urls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-87887"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "CVE-2026-80325: Ping Identity PingIDM – Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability (added to CISA KEV)",
+    "slug": "cve-2026-80325-ping-identity-pingidm",
+    "urls": [
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "Claude still falls for old jailbreak exploits",
+    "slug": "claude-still-falls-for-old-jailbreak",
+    "urls": [
+      "https://spectrum.ieee.org/anthropic-ipo-security"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "slug": "openai-mcpfs-mcp-filesystem",
+    "urls": [
+      "https://github.com/openai/mcpfs"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "title": "NSA, NIST, and post-quantum cryptography (2022)",
+    "slug": "nsa-nist-and-post-quantum-cryptography",
+    "urls": [
+      "https://blog.cr.yp.to/20220805-nsa.html"
+    ]
+  }
+]
