@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T17:01:22.262-05:00",
-  "lastLink": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-  "lastId": "1kvoa6o000",
-  "lastFilePath": "bleepingcomp/pages/2026/12/04/gskill-website-hacked-to-distribute-malware-in-software-downloads.md",
+  "updatedAt": "2026-12-05T10:01:44.454-05:00",
+  "lastLink": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+  "lastId": "19rsb0k000",
+  "lastFilePath": "bleepingcomp/pages/2026/12/05/ctm360-fake-google-play-and-app-store-pages-push-casino-scams.md",
   "items": [
     {
-      "id": "1kvoa6o000",
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "filePath": "bleepingcomp/pages/2026/12/04/gskill-website-hacked-to-distribute-malware-in-software-downloads.md",
-      "committedAt": "2026-12-04T17:01:22.262-05:00",
-      "title": "G.SKILL website hacked to distribute malware in software downloads"
+      "id": "19rsb0k000",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "filePath": "bleepingcomp/pages/2026/12/05/ctm360-fake-google-play-and-app-store-pages-push-casino-scams.md",
+      "committedAt": "2026-12-05T10:01:44.454-05:00",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams"
     }
   ]
 }
