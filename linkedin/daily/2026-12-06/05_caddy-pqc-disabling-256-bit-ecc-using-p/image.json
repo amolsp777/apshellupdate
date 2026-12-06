@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 5,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+  "summary": "63 points, 4 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "4.1"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "triplebit.org"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}

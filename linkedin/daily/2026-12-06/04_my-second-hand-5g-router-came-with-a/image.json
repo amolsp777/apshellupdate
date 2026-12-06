@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 4,
+  "pillar": "InfraSec",
+  "tag": "INFRASEC · TRENDING",
+  "items": [
+    {
+      "label": "Find it",
+      "detail": "know if you run the affected version"
+    },
+    {
+      "label": "Fix it",
+      "detail": "patch or apply the mitigation"
+    },
+    {
+      "label": "Check it",
+      "detail": "look for signs of use"
+    }
+  ],
+  "headline": "My second-hand 5G router came with a Tailscale backdoor named after me",
+  "summary": "231 points, 112 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.2"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "blog.euhe.eu"
+  ],
+  "takeaway": "Patch first, then check your logs for signs it was already used."
+}

@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 3,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+  "summary": "83 points, 29 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.3"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "github.com"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}

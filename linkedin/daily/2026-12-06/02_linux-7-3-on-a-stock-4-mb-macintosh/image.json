@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 2,
+  "pillar": "DevOps",
+  "tag": "DEVOPS · TRENDING",
+  "items": [
+    {
+      "label": "Pin it",
+      "detail": "versions, actions and images"
+    },
+    {
+      "label": "Gate it",
+      "detail": "checks in the pipeline"
+    },
+    {
+      "label": "Automate it",
+      "detail": "remove the manual step"
+    }
+  ],
+  "headline": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+  "summary": "103 points, 30 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.6"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "github.com"
+  ],
+  "takeaway": "Automate the boring fix so it never depends on memory."
+}
