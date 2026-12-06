@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 4,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+  "summary": "During a Claude Opus 5.5 coding session carrying 210,000 tokens of context, an eight-minute coffee break can turn a $0.04 The post Your coffee breaks could be driving up your Claude API bill — Anthropic explains why appeared first on The New Stack .",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.0"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "thenewstack.io"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}

@@ -1,0 +1,46 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 2,
+  "pillar": "InfraSec",
+  "tag": "INFRASEC · TRENDING",
+  "items": [
+    {
+      "label": "Find it",
+      "detail": "know if you run the affected version"
+    },
+    {
+      "label": "Fix it",
+      "detail": "patch or apply the mitigation"
+    },
+    {
+      "label": "Check it",
+      "detail": "look for signs of use"
+    }
+  ],
+  "headline": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+  "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.3"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "CVE",
+      "value": "CVE-2026-136858",
+      "color": "red"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "bleepingcomputer.com"
+  ],
+  "takeaway": "Patch first, then check your logs for signs it was already used."
+}

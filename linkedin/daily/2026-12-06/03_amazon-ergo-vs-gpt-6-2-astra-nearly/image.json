@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 3,
+  "pillar": "Cloud",
+  "tag": "CLOUD · TRENDING",
+  "items": [
+    {
+      "label": "Cap it",
+      "detail": "budgets with hard limits"
+    },
+    {
+      "label": "Alert on it",
+      "detail": "test how fast alerts fire"
+    },
+    {
+      "label": "Review it",
+      "detail": "IAM and spend each month"
+    }
+  ],
+  "headline": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+  "summary": "AWS Ergo, which debuted on Tuesday at the annual AWS re:Invent conference, is an AI model built for coding work. The post Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower appeared first on The New Stack .",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.1"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "thenewstack.io"
+  ],
+  "takeaway": "Set the guardrail before the bill or the breach arrives."
+}

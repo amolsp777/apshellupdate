@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 5,
+  "pillar": "DevOps",
+  "tag": "DEVOPS · TRENDING",
+  "items": [
+    {
+      "label": "Pin it",
+      "detail": "versions, actions and images"
+    },
+    {
+      "label": "Gate it",
+      "detail": "checks in the pipeline"
+    },
+    {
+      "label": "Automate it",
+      "detail": "remove the manual step"
+    }
+  ],
+  "headline": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+  "summary": "Anthropic has introduced Claude Ship, a set of agents that take a pull request (PR) from opened to approved. Code The post Anthropic packaged the software factory. Verification is the piece you need to build. appeared first on The New Stack .",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.0"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "thenewstack.io"
+  ],
+  "takeaway": "Automate the boring fix so it never depends on memory."
+}
