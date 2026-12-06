@@ -162,5 +162,45 @@
     "urls": [
       "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "slug": "hackers-exploit-10-veeam-and-openemr",
+    "urls": [
+      "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+    "slug": "critical-jetbrains-teamcity-flaw",
+    "urls": [
+      "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+    "slug": "amazon-ergo-vs-gpt-6-2-astra-nearly",
+    "urls": [
+      "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+    "slug": "your-coffee-breaks-could-be-driving-up",
+    "urls": [
+      "https://thenewstack.io/claude-prompt-cache-costs/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+    "slug": "anthropic-packaged-the-software-factory",
+    "urls": [
+      "https://thenewstack.io/claude-ship-verification-bottleneck/"
+    ]
   }
 ]

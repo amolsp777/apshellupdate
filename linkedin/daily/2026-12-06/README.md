@@ -7,30 +7,25 @@
 
 | # | Story | Pillar | Trend score | Sources |
 |---|---|---|---|---|
-| 1 | [Mixpanel discloses new security breach impacting customers](01_mixpanel-discloses-new-security-breach/post.md) | InfraSec | 4.7 | 1 |
-| 2 | [The State of Cybersecurity in the Age of AI](02_the-state-of-cybersecurity-in-the-age-of/post.md) | InfraSec | 4.5 | 1 |
-| 3 | [Anthropic, OpenAI confirm flaws in cryptography securing the internet](03_anthropic-openai-confirm-flaws-in/post.md) | AI | 3.9 | 2 |
-| 4 | [We have high output but low confidence: 11 leaders on the AI agent trust problem](04_we-have-high-output-but-low-confidence/post.md) | AI | 3.5 | 1 |
-| 5 | [GL.iNet admits using reverse shells on routers during breach response](05_gl-inet-admits-using-reverse-shells-on/post.md) | Data security | 3.1 | 1 |
+| 1 | [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](01_hackers-exploit-10-veeam-and-openemr/post.md) | InfraSec | 4.5 | 1 |
+| 2 | [Critical JetBrains TeamCity flaw exploited to hijack build agents](02_critical-jetbrains-teamcity-flaw/post.md) | InfraSec | 3.3 | 1 |
+| 3 | [Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower](03_amazon-ergo-vs-gpt-6-2-astra-nearly/post.md) | Cloud | 3.1 | 1 |
+| 4 | [Your coffee breaks could be driving up your Claude API bill — Anthropic explains why](04_your-coffee-breaks-could-be-driving-up/post.md) | Data security | 3 | 1 |
+| 5 | [Anthropic packaged the software factory. Verification is the piece you need to build.](05_anthropic-packaged-the-software-factory/post.md) | DevOps | 3 | 1 |
 
 > [!TIP]
 > Each `post.md` has a ready-made prompt: paste it into claude.ai to get the post, first comment and image JSON.
 
 ## 🔎 How these were picked
 
-- Stories collected: 92, on-topic: 37, distinct stories: 34, not covered before: 21
+- Stories collected: 92, on-topic: 37, distinct stories: 34, not covered before: 16
 - Feeds that failed today: DevOps.com
 - Picked by trend score, at most 2 per pillar (no AI).
 
 <details><summary>All candidates</summary>
 
-- **4.7** · [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/) · BleepingComputer
-- **4.5** · [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html) · The Hacker News
 - **4.5** · [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) · The Hacker News
-- **3.9** · [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) · BleepingComputer, The Hacker News
-- **3.5** · [We have high output but low confidence: 11 leaders on the AI agent trust problem](https://thenewstack.io/ai-agent-trust-gap/) · The New Stack
 - **3.3** · [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/) · BleepingComputer
-- **3.1** · [GL.iNet admits using reverse shells on routers during breach response](https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/) · BleepingComputer
 - **3.1** · [Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower](https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/) · The New Stack
 - **3** · [Your coffee breaks could be driving up your Claude API bill — Anthropic explains why](https://thenewstack.io/claude-prompt-cache-costs/) · The New Stack
 - **3** · [Anthropic packaged the software factory. Verification is the piece you need to build.](https://thenewstack.io/claude-ship-verification-bottleneck/) · The New Stack
