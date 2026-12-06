@@ -81,5 +81,45 @@
     "urls": [
       "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+    "slug": "dkim-was-introduced-at-a-unlucky-time-or",
+    "urls": [
+      "https://dreamstation.systems/personal/dkimdebian.html"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "slug": "linux-7-3-on-a-stock-4-mb-macintosh",
+    "urls": [
+      "https://github.com/ActionRetro/nugget-linux"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "slug": "show-hn-post-quantum-secure-boot-for-the",
+    "urls": [
+      "https://github.com/microtun/microtun-boot"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+    "slug": "my-second-hand-5g-router-came-with-a",
+    "urls": [
+      "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert",
+    "slug": "caddy-pqc-disabling-256-bit-ecc-using-p",
+    "urls": [
+      "https://www.triplebit.org/blog/pqc-2026-caddy/"
+    ]
   }
 ]
