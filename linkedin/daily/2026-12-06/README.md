@@ -7,31 +7,26 @@
 
 | # | Story | Pillar | Trend score | Sources |
 |---|---|---|---|---|
-| 1 | [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](01_dkim-was-introduced-at-a-unlucky-time-or/post.md) | InfraSec | 5.6 | 1 |
-| 2 | [Linux 7.3 on a stock 4 MB Macintosh Plus](02_linux-7-3-on-a-stock-4-mb-macintosh/post.md) | DevOps | 5.6 | 1 |
-| 3 | [Show HN: Post-quantum secure boot for the ESP32 and Pico 2](03_show-hn-post-quantum-secure-boot-for-the/post.md) | Data security | 5.3 | 1 |
-| 4 | [My second-hand 5G router came with a Tailscale backdoor named after me](04_my-second-hand-5g-router-came-with-a/post.md) | InfraSec | 5.2 | 1 |
-| 5 | [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert](05_caddy-pqc-disabling-256-bit-ecc-using-p/post.md) | Data security | 4.1 | 1 |
+| 1 | [Mixpanel discloses new security breach impacting customers](01_mixpanel-discloses-new-security-breach/post.md) | InfraSec | 4.7 | 1 |
+| 2 | [The State of Cybersecurity in the Age of AI](02_the-state-of-cybersecurity-in-the-age-of/post.md) | InfraSec | 4.5 | 1 |
+| 3 | [Anthropic, OpenAI confirm flaws in cryptography securing the internet](03_anthropic-openai-confirm-flaws-in/post.md) | AI | 3.9 | 2 |
+| 4 | [We have high output but low confidence: 11 leaders on the AI agent trust problem](04_we-have-high-output-but-low-confidence/post.md) | AI | 3.5 | 1 |
+| 5 | [GL.iNet admits using reverse shells on routers during breach response](05_gl-inet-admits-using-reverse-shells-on/post.md) | Data security | 3.1 | 1 |
 
 > [!TIP]
 > Each `post.md` has a ready-made prompt: paste it into claude.ai to get the post, first comment and image JSON.
 
 ## 🔎 How these were picked
 
-- Stories collected: 92, on-topic: 37, distinct stories: 34, not covered before: 26
+- Stories collected: 92, on-topic: 37, distinct stories: 34, not covered before: 21
 - Feeds that failed today: DevOps.com
 - Picked by trend score, at most 2 per pillar (no AI).
 
 <details><summary>All candidates</summary>
 
-- **5.6** · [DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166](https://dreamstation.systems/personal/dkimdebian.html) · Hacker News
-- **5.6** · [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux) · Hacker News
-- **5.3** · [Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot) · Hacker News
-- **5.2** · [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/) · Hacker News
 - **4.7** · [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/) · BleepingComputer
 - **4.5** · [The State of Cybersecurity in the Age of AI](https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html) · The Hacker News
 - **4.5** · [Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks](https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html) · The Hacker News
-- **4.1** · [Caddy: PQC, Disabling 256-bit ECC, Using P-384 Let's Encrypt Cert](https://www.triplebit.org/blog/pqc-2026-caddy/) · Hacker News
 - **3.9** · [Anthropic, OpenAI confirm flaws in cryptography securing the internet](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) · BleepingComputer, The Hacker News
 - **3.5** · [We have high output but low confidence: 11 leaders on the AI agent trust problem](https://thenewstack.io/ai-agent-trust-gap/) · The New Stack
 - **3.3** · [Critical JetBrains TeamCity flaw exploited to hijack build agents](https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/) · BleepingComputer

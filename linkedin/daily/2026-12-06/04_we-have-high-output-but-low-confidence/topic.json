@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-06",
+  "rank": 4,
+  "slug": "we-have-high-output-but-low-confidence",
+  "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+  "pillar": "AI",
+  "score": 3.5,
+  "mentions": 1,
+  "why_trending": "Covered by 1 source in the last 36 hours: The New Stack.",
+  "audience_angle": "",
+  "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack .",
+  "cves": [],
+  "sources": [
+    {
+      "title": "thenewstack.io",
+      "url": "https://thenewstack.io/ai-agent-trust-gap/"
+    }
+  ],
+  "mode": "none",
+  "post_text": "",
+  "first_comment": "Sources:\n• thenewstack.io – https://thenewstack.io/ai-agent-trust-gap/",
+  "verify": [],
+  "prompt": "I'm an Infrastructure Engineer and I post about InfraSec, data security, DevOps and cloud on LinkedIn. Help me write one post about the story below. I want to come across as a practical engineer who explains what a story means for people running real infrastructure, and what to do about it this week.\n\n<story>\nTitle: We have high output but low confidence: 11 leaders on the AI agent trust problem\nPillar: AI\nSummary: Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack .\nSources:\n- https://thenewstack.io/ai-agent-trust-gap/\n</story>\n\nOpen the source links and read them first. Use only facts you can confirm there: don't invent numbers, CVE ids, versions, dates or names. If something is unclear, leave it out and tell me what to check.\n\nPost rules (plain text for LinkedIn: no Markdown, no bold, no links in the post; 1,300-1,700 characters):\n1. A 1-2 line hook with one emoji, then a blank line.\n2. What happened, in 2-4 short lines.\n3. Why it matters for people who run infrastructure: the lesson, not the news.\n4. \"🪜 What I'd do this week:\" then 3-5 concrete steps on their own lines, starting with 1️⃣ 2️⃣ 3️⃣ 4️⃣ 5️⃣.\n5. \"✅ Quick check\" and one question readers can answer about their own environment in under a minute.\n6. \"💡 \" and a one or two line takeaway.\n7. \"👉 \" and a question that invites comments.\n8. A last line with 3-5 hashtags.\nVoice: first person, calm, practical, a little dry. Short lines, blank lines between blocks. No hype words, no fear-mongering. Never mention an employer, customers, real IPs or hostnames (use example.com / 203.0.113.10 if needed).\n\nReply with exactly four parts:\n\n1. POST: the post text, ready to paste.\n2. FIRST COMMENT: \"Sources:\" then one line per source as \"• <title> – <url>\".\n3. CHECK: the 2-4 facts I should double-check before posting.\n4. IMAGE JSON: one JSON code block for my image generator. Pick the layout that fits the story best:\n   - \"hero_number\": one striking value in big_value (max 10 chars) + big_label (max 50) + exactly 4 items (label max 30, detail max 55)\n   - \"checklist\": big_label = heading (max 30) + 4-6 items (label max 40, detail max 70)\n   - \"versus\": left_title / right_title (max 22) + 3-5 left_items and the same number of right_items (max 45 each)\n   - \"flow\": 3-5 ordered steps as items (label max 40, detail max 70)\n   - \"timeline\": 3-5 items where label is a short date like \"19 Nov\" (max 8) and detail is the event (max 75); optional big_value + big_label\n   Every layout also needs: tag (e.g. \"AI · TRENDING\", max 32), title_line1 and title_line2 (max 22 each; line 2 is the punchline), subtitle (max 70), takeaway (max 65). Unused fields are \"\" or [].\n   Use exactly these keys:\n   {\"layout\": \"\", \"pillar\": \"AI\", \"tag\": \"\", \"title_line1\": \"\", \"title_line2\": \"\", \"subtitle\": \"\", \"big_value\": \"\", \"big_label\": \"\", \"items\": [{\"label\": \"\", \"detail\": \"\"}], \"left_title\": \"\", \"left_items\": [], \"right_title\": \"\", \"right_items\": [], \"takeaway\": \"\"}"
+}

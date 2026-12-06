@@ -121,5 +121,46 @@
     "urls": [
       "https://www.triplebit.org/blog/pqc-2026-caddy/"
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Mixpanel discloses new security breach impacting customers",
+    "slug": "mixpanel-discloses-new-security-breach",
+    "urls": [
+      "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "The State of Cybersecurity in the Age of AI",
+    "slug": "the-state-of-cybersecurity-in-the-age-of",
+    "urls": [
+      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+    "slug": "anthropic-openai-confirm-flaws-in",
+    "urls": [
+      "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+    "slug": "we-have-high-output-but-low-confidence",
+    "urls": [
+      "https://thenewstack.io/ai-agent-trust-gap/"
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "title": "GL.iNet admits using reverse shells on routers during breach response",
+    "slug": "gl-inet-admits-using-reverse-shells-on",
+    "urls": [
+      "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+    ]
   }
 ]
