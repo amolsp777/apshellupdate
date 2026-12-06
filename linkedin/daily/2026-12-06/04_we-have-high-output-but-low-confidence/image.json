@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 4,
+  "pillar": "AI",
+  "tag": "AI · TRENDING",
+  "items": [
+    {
+      "label": "Scope it",
+      "detail": "what the AI tool can reach"
+    },
+    {
+      "label": "Verify it",
+      "detail": "never trust output blindly"
+    },
+    {
+      "label": "Log it",
+      "detail": "prompts, actions and access"
+    }
+  ],
+  "headline": "We have high output but low confidence: 11 leaders on the AI agent trust problem",
+  "summary": "Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post We have high output but low confidence: 11 leaders on the AI agent trust problem appeared first on The New Stack .",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.5"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "thenewstack.io"
+  ],
+  "takeaway": "Treat AI output like any untrusted input: verify it."
+}

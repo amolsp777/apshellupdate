@@ -1,0 +1,42 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 3,
+  "pillar": "AI",
+  "tag": "AI · TRENDING",
+  "items": [
+    {
+      "label": "Scope it",
+      "detail": "what the AI tool can reach"
+    },
+    {
+      "label": "Verify it",
+      "detail": "never trust output blindly"
+    },
+    {
+      "label": "Log it",
+      "detail": "prompts, actions and access"
+    }
+  ],
+  "headline": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+  "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.9"
+    },
+    {
+      "label": "sources",
+      "value": "2"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "bleepingcomputer.com",
+    "thehackernews.com"
+  ],
+  "takeaway": "Treat AI output like any untrusted input: verify it."
+}

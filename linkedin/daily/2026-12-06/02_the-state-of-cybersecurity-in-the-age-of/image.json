@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 2,
+  "pillar": "InfraSec",
+  "tag": "INFRASEC · TRENDING",
+  "items": [
+    {
+      "label": "Find it",
+      "detail": "know if you run the affected version"
+    },
+    {
+      "label": "Fix it",
+      "detail": "patch or apply the mitigation"
+    },
+    {
+      "label": "Check it",
+      "detail": "look for signs of use"
+    }
+  ],
+  "headline": "The State of Cybersecurity in the Age of AI",
+  "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "4.5"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "thehackernews.com"
+  ],
+  "takeaway": "Patch first, then check your logs for signs it was already used."
+}

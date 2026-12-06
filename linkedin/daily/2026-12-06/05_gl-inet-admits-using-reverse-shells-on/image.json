@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 5,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "GL.iNet admits using reverse shells on routers during breach response",
+  "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "3.1"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "6 Dec"
+    }
+  ],
+  "sources": [
+    "bleepingcomputer.com"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}
