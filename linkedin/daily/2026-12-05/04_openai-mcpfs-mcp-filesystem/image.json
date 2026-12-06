@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 4,
+  "pillar": "AI",
+  "tag": "AI · TRENDING",
+  "items": [
+    {
+      "label": "Scope it",
+      "detail": "what the AI tool can reach"
+    },
+    {
+      "label": "Verify it",
+      "detail": "never trust output blindly"
+    },
+    {
+      "label": "Log it",
+      "detail": "prompts, actions and access"
+    }
+  ],
+  "headline": "OpenAI mcpfs: MCP Filesystem Tools",
+  "summary": "97 points, 51 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.9"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "5 Dec"
+    }
+  ],
+  "sources": [
+    "github.com"
+  ],
+  "takeaway": "Treat AI output like any untrusted input: verify it."
+}

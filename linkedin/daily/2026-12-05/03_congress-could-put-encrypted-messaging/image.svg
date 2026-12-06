@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><marker id="ae6edf7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e6edf7"/></marker><marker id="a8b9bb4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b9bb4"/></marker><marker id="a22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22d3ee"/></marker><marker id="af43f5e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f43f5e"/></marker><marker id="a22c55e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="aa78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker><marker id="afb923c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="a34d399" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker><marker id="a818cf8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#818cf8"/></marker><marker id="afbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+  <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity="0.45"/></filter>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<linearGradient id="vbar" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fb923c"/><stop offset="0.45" stop-color="#22d3ee"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.05" r="0.7">
+  <stop offset="0" stop-color="#1e3a8a" stop-opacity="0.85"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.4" fill="#1c2742"/></pattern>
+</defs>
+<defs><radialGradient id="g0" cx="0.9" cy="0.15" r="0.6"><stop offset="0" stop-color="#065f46" stop-opacity="0.55"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient><radialGradient id="g1" cx="0.05" cy="0.75" r="0.5"><stop offset="0" stop-color="#1e3a8a" stop-opacity="0.45"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+<linearGradient id="cool" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="#0b1020" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#dots)" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#g0)" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#g1)" fill-opacity="1"/>
+<g transform="translate(0,30)">
+<rect x="60" y="50" width="417.08" height="52" rx="26" fill="#0e1a2b" fill-opacity="1" stroke="#34d399" stroke-width="2"/>
+<circle cx="88" cy="76" r="7" fill="#f43f5e"/>
+<text x="106" y="85" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="700" fill="#34d399" text-anchor="start" letter-spacing="2">DATA SECURITY · TRENDING</text>
+<text x="60" y="197.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="70" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1"></text>
+<text x="60" y="277.5" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="70" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="-1"></text>
+<text x="60" y="194" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="64" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1">Congress Could Put</text>
+<text x="60" y="266" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="64" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1">Encrypted Messaging at Risk</text>
+<text x="60" y="338" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="64" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="-1">in Next Week's Defense Vote</text>
+<rect x="60.0" y="388" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="84.0" y="446" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="0">5.9</text>
+<text x="84.0" y="480" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">TREND SCORE</text>
+<rect x="386.6666666666667" y="388" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="410.6666666666667" y="446" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="0">1</text>
+<text x="410.6666666666667" y="480" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">SOURCES</text>
+<rect x="713.3333333333334" y="388" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="737.3333333333334" y="446" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="0">5 Dec</text>
+<text x="737.3333333333334" y="480" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">FOUND</text>
+<rect x="60" y="528" width="960" height="156" rx="28" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2" filter="url(#shadow)"/>
+<g transform="translate(96,558) scale(1.25)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></g>
+<text x="140" y="583" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="800" fill="#34d399" text-anchor="start" letter-spacing="2">THE STORY</text>
+<text x="96" y="640" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="500" fill="#e6edf7" text-anchor="start" letter-spacing="0">158 points, 31 comments on Hacker News</text>
+<rect x="60" y="708" width="960" height="298" rx="28" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2" filter="url(#shadow)"/>
+<g transform="translate(96,736) scale(1.25)" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L4 12l8-8z"/></g>
+<text x="140" y="761" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="800" fill="#22c55e" text-anchor="start" letter-spacing="2">YOUR MOVE</text>
+<circle cx="116" cy="807.0" r="17" fill="#22c55e"/>
+<path d="M108.35,807.0 L114.3,812.95 L124.5,801.05" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="815.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Map it</text>
+<text x="287.25" y="815.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">know where the data lives</text>
+<circle cx="116" cy="881.0" r="17" fill="#22c55e"/>
+<path d="M108.35,881.0 L114.3,886.95 L124.5,875.05" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="889.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Limit it</text>
+<text x="287.25" y="889.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">least access, short retention</text>
+<circle cx="116" cy="955.0" r="17" fill="#22c55e"/>
+<path d="M108.35,955.0 L114.3,960.95 L124.5,949.05" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="963.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Watch it</text>
+<text x="287.25" y="963.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">alert on unusual reads</text>
+<rect x="60" y="1030" width="960" height="120" rx="24" fill="#0e1a2b" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<g transform="translate(92,1052) scale(1.0833333333333333)" fill="none" stroke="#8b9bb4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></g>
+<text x="130" y="1074" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="800" fill="#8b9bb4" text-anchor="start" letter-spacing="2">SOURCES</text>
+<rect x="92" y="1092" width="118.46" height="38" rx="19" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-width="1.5"/>
+<text x="151.23" y="1118" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="19" font-weight="600" fill="#34d399" text-anchor="middle" letter-spacing="0">eff.org</text>
+<rect x="60" y="1170" width="960" height="112" rx="26" fill="#0e1a2b" fill-opacity="1" stroke="#34d399" stroke-width="2.5" filter="url(#shadow)"/>
+<rect x="88" y="1194" width="64" height="64" rx="17.92" fill="#34d399" fill-opacity="0.14"/>
+<g transform="translate(100.8,1206.8) scale(1.5999999999999999)" fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></g>
+<text x="176" y="1234" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Know where the data lives before someone else finds it.</text>
+</g>
+</svg>

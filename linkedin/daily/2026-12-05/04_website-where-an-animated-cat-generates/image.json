@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 4,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "Website where an animated cat generates your password",
+  "summary": "211 points, 70 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.8"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "5 Dec"
+    }
+  ],
+  "sources": [
+    "catpassword.com"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}

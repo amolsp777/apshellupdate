@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350">
+<defs><marker id="ae6edf7" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e6edf7"/></marker><marker id="a8b9bb4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b9bb4"/></marker><marker id="a22d3ee" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22d3ee"/></marker><marker id="af43f5e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f43f5e"/></marker><marker id="a22c55e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#22c55e"/></marker><marker id="aa78bfa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a78bfa"/></marker><marker id="afb923c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fb923c"/></marker><marker id="a34d399" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34d399"/></marker><marker id="a818cf8" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#818cf8"/></marker><marker id="afbbf24" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#fbbf24"/></marker>
+<filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+  <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#000" flood-opacity="0.45"/></filter>
+<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<linearGradient id="vbar" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fb923c"/><stop offset="0.45" stop-color="#22d3ee"/><stop offset="1" stop-color="#22c55e"/></linearGradient>
+<radialGradient id="glow" cx="0.85" cy="0.05" r="0.7">
+  <stop offset="0" stop-color="#1e3a8a" stop-opacity="0.85"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+  <circle cx="2" cy="2" r="1.4" fill="#1c2742"/></pattern>
+</defs>
+<defs><radialGradient id="g0" cx="0.5" cy="0.0" r="0.7"><stop offset="0" stop-color="#0e7490" stop-opacity="0.55"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient><radialGradient id="g1" cx="0.9" cy="0.95" r="0.5"><stop offset="0" stop-color="#7f1d1d" stop-opacity="0.4"/><stop offset="1" stop-color="#0b1020" stop-opacity="0"/></radialGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+<linearGradient id="cool" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#818cf8"/></linearGradient></defs>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="#0b1020" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#dots)" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#g0)" fill-opacity="1"/>
+<rect x="0" y="0" width="1080" height="1350" rx="0" fill="url(#g1)" fill-opacity="1"/>
+<g transform="translate(0,30)">
+<rect x="60" y="50" width="304.72" height="52" rx="26" fill="#0e1a2b" fill-opacity="1" stroke="#818cf8" stroke-width="2"/>
+<circle cx="88" cy="76" r="7" fill="#f43f5e"/>
+<text x="106" y="85" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="700" fill="#818cf8" text-anchor="start" letter-spacing="2">CLOUD · TRENDING</text>
+<text x="60" y="197.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="70" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1"></text>
+<text x="60" y="277.5" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="70" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="-1"></text>
+<text x="60" y="192" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="62" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1">Google sent me to collections:</text>
+<text x="60" y="261" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="62" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="-1">GCP's 20-min AI alert fired 10h</text>
+<text x="60" y="330" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="62" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="-1">late ($76K bill)</text>
+<rect x="60.0" y="380" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="84.0" y="438" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="0">5.2</text>
+<text x="84.0" y="472" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">TREND SCORE</text>
+<rect x="386.6666666666667" y="380" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="410.6666666666667" y="438" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="0">1</text>
+<text x="410.6666666666667" y="472" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">SOURCES</text>
+<rect x="713.3333333333334" y="380" width="306.6666666666667" height="112" rx="22" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<text x="737.3333333333334" y="438" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="34" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="0">5 Dec</text>
+<text x="737.3333333333334" y="472" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="700" fill="#8b9bb4" text-anchor="start" letter-spacing="2">FOUND</text>
+<rect x="60" y="520" width="960" height="156" rx="28" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2" filter="url(#shadow)"/>
+<g transform="translate(96,550) scale(1.25)" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></g>
+<text x="140" y="575" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="800" fill="#818cf8" text-anchor="start" letter-spacing="2">THE STORY</text>
+<text x="96" y="632" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="34" font-weight="500" fill="#e6edf7" text-anchor="start" letter-spacing="0">610 points, 347 comments on Hacker News</text>
+<rect x="60" y="700" width="960" height="306" rx="28" fill="#121a2e" fill-opacity="1" stroke="#24304d" stroke-width="2" filter="url(#shadow)"/>
+<g transform="translate(96,728) scale(1.25)" fill="none" stroke="#22c55e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L4 12l8-8z"/></g>
+<text x="140" y="753" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="800" fill="#22c55e" text-anchor="start" letter-spacing="2">YOUR MOVE</text>
+<circle cx="116" cy="800.3333333333334" r="17" fill="#22c55e"/>
+<path d="M108.35,800.3333333333334 L114.3,806.2833333333334 L124.5,794.3833333333333" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="808.3333333333334" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Cap it</text>
+<text x="313.5" y="808.3333333333334" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">budgets with hard limits</text>
+<circle cx="116" cy="877.0" r="17" fill="#22c55e"/>
+<path d="M108.35,877.0 L114.3,882.95 L124.5,871.05" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="885.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Alert on it</text>
+<text x="313.5" y="885.0" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">test how fast alerts fire</text>
+<circle cx="116" cy="953.6666666666667" r="17" fill="#22c55e"/>
+<path d="M108.35,953.6666666666667 L114.3,959.6166666666668 L124.5,947.7166666666667" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="961.6666666666667" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="25" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Review it</text>
+<text x="313.5" y="961.6666666666667" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="22" font-weight="500" fill="#8b9bb4" text-anchor="start" letter-spacing="0">IAM and spend each month</text>
+<rect x="60" y="1030" width="960" height="120" rx="24" fill="#0e1a2b" fill-opacity="1" stroke="#24304d" stroke-width="2"/>
+<g transform="translate(92,1052) scale(1.0833333333333333)" fill="none" stroke="#8b9bb4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20"/></g>
+<text x="130" y="1074" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="17" font-weight="800" fill="#8b9bb4" text-anchor="start" letter-spacing="2">SOURCES</text>
+<rect x="92" y="1092" width="153.8" height="38" rx="19" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-width="1.5"/>
+<text x="168.9" y="1118" font-family="'Cascadia Code','Cascadia Mono',Consolas,'DejaVu Sans Mono',monospace" font-size="19" font-weight="600" fill="#818cf8" text-anchor="middle" letter-spacing="0">reddit.com</text>
+<rect x="60" y="1170" width="960" height="112" rx="26" fill="#0e1a2b" fill-opacity="1" stroke="#818cf8" stroke-width="2.5" filter="url(#shadow)"/>
+<rect x="88" y="1194" width="64" height="64" rx="17.92" fill="#818cf8" fill-opacity="0.14"/>
+<g transform="translate(100.8,1206.8) scale(1.5999999999999999)" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></g>
+<text x="176" y="1234" font-family="'Segoe UI Variable Display','Segoe UI',Inter,'DejaVu Sans',Arial,sans-serif" font-size="27" font-weight="800" fill="#e6edf7" text-anchor="start" letter-spacing="0">Set the guardrail before the bill or the breach arrives.</text>
+</g>
+</svg>

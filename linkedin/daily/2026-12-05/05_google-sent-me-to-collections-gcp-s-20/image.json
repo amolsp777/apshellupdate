@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 5,
+  "pillar": "Cloud",
+  "tag": "CLOUD · TRENDING",
+  "items": [
+    {
+      "label": "Cap it",
+      "detail": "budgets with hard limits"
+    },
+    {
+      "label": "Alert on it",
+      "detail": "test how fast alerts fire"
+    },
+    {
+      "label": "Review it",
+      "detail": "IAM and spend each month"
+    }
+  ],
+  "headline": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+  "summary": "610 points, 347 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.2"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "5 Dec"
+    }
+  ],
+  "sources": [
+    "reddit.com"
+  ],
+  "takeaway": "Set the guardrail before the bill or the breach arrives."
+}

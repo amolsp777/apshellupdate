@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 3,
+  "pillar": "Data security",
+  "tag": "DATA SECURITY · TRENDING",
+  "items": [
+    {
+      "label": "Map it",
+      "detail": "know where the data lives"
+    },
+    {
+      "label": "Limit it",
+      "detail": "least access, short retention"
+    },
+    {
+      "label": "Watch it",
+      "detail": "alert on unusual reads"
+    }
+  ],
+  "headline": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+  "summary": "158 points, 31 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "5.9"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "5 Dec"
+    }
+  ],
+  "sources": [
+    "eff.org"
+  ],
+  "takeaway": "Know where the data lives before someone else finds it."
+}

@@ -1,0 +1,41 @@
+{
+  "layout": "story",
+  "auto": true,
+  "rank": 3,
+  "pillar": "AI",
+  "tag": "AI · TRENDING",
+  "items": [
+    {
+      "label": "Scope it",
+      "detail": "what the AI tool can reach"
+    },
+    {
+      "label": "Verify it",
+      "detail": "never trust output blindly"
+    },
+    {
+      "label": "Log it",
+      "detail": "prompts, actions and access"
+    }
+  ],
+  "headline": "Claude still falls for old jailbreak exploits",
+  "summary": "398 points, 234 comments on Hacker News",
+  "facts": [
+    {
+      "label": "trend score",
+      "value": "6.0"
+    },
+    {
+      "label": "sources",
+      "value": "1"
+    },
+    {
+      "label": "found",
+      "value": "5 Dec"
+    }
+  ],
+  "sources": [
+    "spectrum.ieee.org"
+  ],
+  "takeaway": "Treat AI output like any untrusted input: verify it."
+}
